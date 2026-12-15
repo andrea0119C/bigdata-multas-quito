@@ -1,0 +1,27 @@
+# Datos generados
+data/**/*.parquet
+data/**/*.csv
+data/**/*.json
+data/**/_SUCCESS
+data/**/*.crc
+
+# Checkpoints de Spark
+checkpoints/*
+!checkpoints/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y credenciales
+.env
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db

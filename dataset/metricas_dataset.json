@@ -1,0 +1,20 @@
+{
+  "semilla": 42,
+  "particiones_generacion": 8,
+  "version_pyspark": "4.0.5",
+  "registros_base": 5000000,
+  "filas_totales": 5005000,
+  "ids_unicos": 5000000,
+  "duplicados_adicionales": 5000,
+  "valores_nulos": 250436,
+  "porcentaje_nulos": 5.0037,
+  "velocidades_invalidas": 49936,
+  "porcentaje_velocidades_invalidas": 0.9977,
+  "anuladas_sin_valor": 12449,
+  "filas_fuera_dominio": 0,
+  "tiempo_generacion_escritura_s": 41.9212,
+  "tiempo_lectura_metadatos_s": 0.4892,
+  "tiempo_validacion_s": 17.6293,
+  "tamano_parquet_mib": 178.18,
+  "ruta_raw": "./data/raw/multas_batch.parquet"
+}

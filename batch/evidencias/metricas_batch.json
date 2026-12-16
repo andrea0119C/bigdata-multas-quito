@@ -1,0 +1,147 @@
+{
+  "modo": "completo",
+  "version_pyspark": "4.0.5",
+  "version_python": "3.13.18",
+  "master": "local[*]",
+  "nucleos_cpu": 2,
+  "particiones_shuffle_configuradas": 8,
+  "zona_horaria": "America/Guayaquil",
+  "calidad_raw": {
+    "filas_raw": 5005000,
+    "ids_unicos_raw": 5000000,
+    "ids_nulos_raw": 0,
+    "nulos_raw": 250436,
+    "radar_invalido_raw": 49936,
+    "anuladas_sin_valor_raw": 12449,
+    "duplicados_adicionales_raw": 5000
+  },
+  "duplicados_eliminados": 5000,
+  "filas_deduplicadas": 5000000,
+  "iqr": {
+    "q1": 53.53,
+    "q3": 94.89,
+    "iqr": 41.36,
+    "limite_inferior": -8.509999999999998,
+    "limite_superior": 156.93,
+    "error_rango_relativo": 0.001,
+    "atipicos_iqr": 49894,
+    "radar_invalido_deduplicado": 49894,
+    "radar_detectado_iqr": 49894,
+    "atipicos_hasta_250": 0
+  },
+  "clasificacion": {
+    "filas_cuarentena": 49894,
+    "radar_en_cuarentena": 49894,
+    "anuladas_sin_valor_en_cuarentena": 138,
+    "anuladas_sin_valor_descartadas": 12305,
+    "filas_candidatas_curated": 4937801,
+    "nulos_a_imputar": 235398
+  },
+  "mediana_imputacion_usd": 252.87,
+  "calidad_curated": {
+    "filas_curated": 4937801,
+    "ids_unicos_curated": 4937801,
+    "valores_imputados": 235398,
+    "nulos_monto_curated": 0,
+    "radares_invalidos_curated": 0
+  },
+  "indicadores_globales": {
+    "total_multas": 4937801,
+    "multas_pagadas": 2642400,
+    "pagadas_valor_conocido": 2510233,
+    "pagadas_valor_desconocido": 132167,
+    "recaudacion_usd": "565913898.29",
+    "velocidad_media_kmh": 76.25,
+    "multas_valor_imputado": 235398
+  },
+  "resumenes": {
+    "por_corredor": {
+      "filas_resumen": 6,
+      "total_multas": 4937801,
+      "multas_pagadas": 2642400,
+      "pagadas_valor_conocido": 2510233,
+      "pagadas_valor_desconocido": 132167,
+      "recaudacion_usd": "565913898.29",
+      "multas_valor_imputado": 235398
+    },
+    "por_hora": {
+      "filas_resumen": 24,
+      "total_multas": 4937801,
+      "multas_pagadas": 2642400,
+      "pagadas_valor_conocido": 2510233,
+      "pagadas_valor_desconocido": 132167,
+      "recaudacion_usd": "565913898.29",
+      "multas_valor_imputado": 235398
+    },
+    "por_tipo": {
+      "filas_resumen": 4,
+      "total_multas": 4937801,
+      "multas_pagadas": 2642400,
+      "pagadas_valor_conocido": 2510233,
+      "pagadas_valor_desconocido": 132167,
+      "recaudacion_usd": "565913898.29",
+      "multas_valor_imputado": 235398
+    },
+    "diario_corredor_hora_tipo": {
+      "filas_resumen": 192225,
+      "total_multas": 4937801,
+      "multas_pagadas": 2642400,
+      "pagadas_valor_conocido": 2510233,
+      "pagadas_valor_desconocido": 132167,
+      "recaudacion_usd": "565913898.29",
+      "multas_valor_imputado": 235398
+    }
+  },
+  "particiones_fisicas": [
+    {
+      "carpeta": "sector_vial=10 de Agosto",
+      "archivos_parquet": 8
+    },
+    {
+      "carpeta": "sector_vial=Guayasamín",
+      "archivos_parquet": 8
+    },
+    {
+      "carpeta": "sector_vial=Maldonado",
+      "archivos_parquet": 8
+    },
+    {
+      "carpeta": "sector_vial=Mariscal Sucre",
+      "archivos_parquet": 8
+    },
+    {
+      "carpeta": "sector_vial=Ruta Viva",
+      "archivos_parquet": 8
+    },
+    {
+      "carpeta": "sector_vial=Simón Bolívar",
+      "archivos_parquet": 8
+    }
+  ],
+  "operadores_plan": {
+    "PartitionFilters": true,
+    "PushedFilters": true,
+    "Exchange": true
+  },
+  "tiempos_s": {
+    "lectura_metadatos_s": 7.0956,
+    "auditoria_raw_s": 29.6723,
+    "deduplicacion_s": 44.828,
+    "iqr_s": 9.6489,
+    "clasificacion_s": 37.8316,
+    "escritura_cuarentena_s": 7.0255,
+    "imputacion_y_control_s": 41.5371,
+    "escritura_curated_s": 30.0468,
+    "escritura_resumenes_s": 27.5343,
+    "consulta_batch_s": 3.1129,
+    "consulta_sparksql_s": 2.0936,
+    "validaciones_finales_s": 4.8416,
+    "total_desde_lectura_s": 288.4608
+  },
+  "validaciones_superadas": true,
+  "rutas_relativas_resultados": {
+    "curated": "data/curated/multas_limpias.parquet",
+    "quarantine": "data/quarantine/batch/multas_cuarentena.parquet",
+    "resumenes": "data/curated/resumenes"
+  }
+}

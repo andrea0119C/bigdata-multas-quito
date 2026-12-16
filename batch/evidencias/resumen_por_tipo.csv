@@ -1,0 +1,5 @@
+tipo_infraccion,total_multas,multas_pagadas,pagadas_valor_conocido,pagadas_valor_desconocido,recaudacion_usd,velocidad_media_kmh,multas_valor_imputado
+Estacionamiento,1234527,660248,627435,32813,141535604.73,64.99,58823
+Exceso Velocidad,1235302,661063,628068,32995,141705735.89,109.99,58807
+Pico y Placa,1233902,660313,626913,33400,141224957.39,65.0,59058
+Semáforo Rojo,1234070,660776,627817,32959,141447600.28,64.99,58710

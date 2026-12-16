@@ -1,0 +1,49 @@
+== Physical Plan ==
+AdaptiveSparkPlan (7)
++- HashAggregate (6)
+   +- Exchange (5)
+      +- HashAggregate (4)
+         +- Project (3)
+            +- Filter (2)
+               +- Scan parquet  (1)
+
+
+(1) Scan parquet 
+Output [4]: [tipo_infraccion#3672, estado_pago#3675, valor_multa_usd_original#3677, sector_vial#3679]
+Batched: true
+Location: InMemoryFileIndex [file:/content/bigdata-multas-quito/data/curated/multas_limpias.parquet]
+PartitionFilters: [isnotnull(sector_vial#3679), (sector_vial#3679 = Simón Bolívar)]
+PushedFilters: [IsNotNull(estado_pago), EqualTo(estado_pago,Pagada)]
+ReadSchema: struct<tipo_infraccion:string,estado_pago:string,valor_multa_usd_original:double>
+
+(2) Filter
+Input [4]: [tipo_infraccion#3672, estado_pago#3675, valor_multa_usd_original#3677, sector_vial#3679]
+Condition : (isnotnull(estado_pago#3675) AND (estado_pago#3675 = Pagada))
+
+(3) Project
+Output [2]: [tipo_infraccion#3672, valor_multa_usd_original#3677]
+Input [4]: [tipo_infraccion#3672, estado_pago#3675, valor_multa_usd_original#3677, sector_vial#3679]
+
+(4) HashAggregate
+Input [2]: [tipo_infraccion#3672, valor_multa_usd_original#3677]
+Keys [1]: [tipo_infraccion#3672]
+Functions [3]: [partial_count(1), partial_count(valor_multa_usd_original#3677), partial_sum(cast(valor_multa_usd_original#3677 as decimal(12,2)))]
+Aggregate Attributes [4]: [count#3698L, count#3699L, sum#3700, isEmpty#3701]
+Results [5]: [tipo_infraccion#3672, count#3702L, count#3703L, sum#3704, isEmpty#3705]
+
+(5) Exchange
+Input [5]: [tipo_infraccion#3672, count#3702L, count#3703L, sum#3704, isEmpty#3705]
+Arguments: hashpartitioning(tipo_infraccion#3672, 8), ENSURE_REQUIREMENTS, [plan_id=1489]
+
+(6) HashAggregate
+Input [5]: [tipo_infraccion#3672, count#3702L, count#3703L, sum#3704, isEmpty#3705]
+Keys [1]: [tipo_infraccion#3672]
+Functions [3]: [count(1), count(valor_multa_usd_original#3677), sum(cast(valor_multa_usd_original#3677 as decimal(12,2)))]
+Aggregate Attributes [3]: [count(1)#3695L, count(valor_multa_usd_original#3677)#3696L, sum(cast(valor_multa_usd_original#3677 as decimal(12,2)))#3697]
+Results [4]: [tipo_infraccion#3672, count(1)#3695L AS multas_pagadas#3681L, count(valor_multa_usd_original#3677)#3696L AS pagadas_valor_conocido#3682L, coalesce(sum(cast(valor_multa_usd_original#3677 as decimal(12,2)))#3697, 0.00) AS recaudacion_usd#3683]
+
+(7) AdaptiveSparkPlan
+Output [4]: [tipo_infraccion#3672, multas_pagadas#3681L, pagadas_valor_conocido#3682L, recaudacion_usd#3683]
+Arguments: isFinalPlan=false
+
+

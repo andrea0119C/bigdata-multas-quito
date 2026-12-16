@@ -38,14 +38,22 @@ compatibilidad con los módulos Batch, Streaming y NoSQL.
 4. Verificar los resultados de generación y calidad.
 5. Respaldar los datos generados en Google Drive.
 
-## Almacenamiento
+## Almacenamiento del dataset completo
 
-El dataset completo se conserva en Google Drive para evitar
-subir archivos masivos al repositorio de GitHub.
+El histórico contiene 5.005.000 registros y se encuentra
+almacenado en Google Drive.
 
-La ruta acordada dentro del proyecto es:
+[Descargar dataset completo en formato Parquet](https://drive.google.com/drive/folders/1GvQBvCDRiqZGOi6IQ4zhXaPK1ixA4_nC?usp=sharing)
+
+La carpeta descargada debe colocarse en:
 
 data/raw/multas_batch.parquet/
+
+Todos los integrantes deben utilizar este mismo histórico
+para garantizar la consistencia de los resultados.
+
+No se debe modificar el dataset original ni subirlo
+directamente al repositorio.
 
 ## Integración con Batch
 

@@ -1,0 +1,130 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/15 23:24:56 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/15 23:24:57 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 1d:da:a7:bb:08:08:3a:a3
+26/12/15 23:25:01 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/15 23:25:01 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/15 23:25:01 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/15 23:25:01 WARN ResolveWriteToStream: Temporary checkpoint location created which is deleted normally when the query didn't fail: /tmp/temporary-dac6fb45-78b8-4395-a166-a71d9b2f5743. If it's required to delete it under any circumstances, please set spark.sql.streaming.forceDeleteTempCheckpointLocation to true. Important to know deleting temp checkpoint folder is best effort.
+26/12/15 23:25:01 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+=== DIAGNÓSTICO DEL ENTORNO STREAMING ===
+Sistema Operativo: Linux | Python: 3.12.16 | CPU: 9
+[PRODUCTOR] lote_0000000005000001.json: 500 eventos
+[PRODUCTOR] lote_0000000005000501.json: 500 eventos
+[PRODUCTOR] lote_0000000005001001.json: 500 eventos
+--- Ciclo 1 | Batch ID: 1 | Filas lote: 1000 | Duración: 728 ms ---
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|ventana_inicio     |ventana_fin        |sector_vial   |n_eventos|n_alertas|velocidad_promedio_kmh|
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Guayasamín    |270      |53       |79.46                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Maldonado     |261      |76       |87.02                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Ruta Viva     |257      |76       |86.16                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Simón Bolívar |237      |58       |83.07                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Mariscal Sucre|230      |50       |83.16                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|10 de Agosto  |221      |66       |85.36                 |
++-------------------+-------------------+--------------+---------+---------+----------------------+
+[PRODUCTOR] lote_0000000005001501.json: 500 eventos
+[PRODUCTOR] lote_0000000005002001.json: 500 eventos
+[PRODUCTOR] lote_0000000005002501.json: 500 eventos
+--- Ciclo 2 | Batch ID: 2 | Filas lote: 500 | Duración: 497 ms ---
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|ventana_inicio     |ventana_fin        |sector_vial   |n_eventos|n_alertas|velocidad_promedio_kmh|
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Guayasamín    |355      |78       |80.73                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Maldonado     |348      |100      |87.02                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Ruta Viva     |341      |100      |86.2                  |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Simón Bolívar |317      |73       |82.04                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Mariscal Sucre|317      |72       |83.13                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|10 de Agosto  |295      |83       |84.15                 |
++-------------------+-------------------+--------------+---------+---------+----------------------+
+[PRODUCTOR] lote_0000000005003001.json: 500 eventos
+[PRODUCTOR] lote_0000000005003501.json: 500 eventos
+--- Ciclo 3 | Batch ID: 4 | Filas lote: 500 | Duración: 465 ms ---
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|ventana_inicio     |ventana_fin        |sector_vial   |n_eventos|n_alertas|velocidad_promedio_kmh|
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|2026-12-15 23:25:10|2026-12-15 23:25:20|10 de Agosto  |184      |45       |80.5                  |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Guayasamín    |177      |52       |85.14                 |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Ruta Viva     |173      |40       |83.15                 |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Simón Bolívar |159      |43       |84.2                  |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Maldonado     |148      |30       |79.3                  |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Mariscal Sucre|138      |38       |85.12                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Guayasamín    |442      |99       |80.84                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Maldonado     |433      |125      |86.9                  |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Ruta Viva     |425      |119      |85.19                 |
+|2026-12-15 23:25:00|2026-12-15 23:25:10|Simón Bolívar |403      |95       |81.69                 |
++-------------------+-------------------+--------------+---------+---------+----------------------+
+only showing top 10 rows
+[PRODUCTOR] lote_0000000005004001.json: 500 eventos
+[PRODUCTOR] lote_0000000005004501.json: 500 eventos
+[PRODUCTOR] lote_0000000005005001.json: 500 eventos
+--- Ciclo 4 | Batch ID: 6 | Filas lote: 1000 | Duración: 559 ms ---
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|ventana_inicio     |ventana_fin        |sector_vial   |n_eventos|n_alertas|velocidad_promedio_kmh|
++-------------------+-------------------+--------------+---------+---------+----------------------+
+|2026-12-15 23:25:20|2026-12-15 23:25:30|Ruta Viva     |90       |23       |81.18                 |
+|2026-12-15 23:25:20|2026-12-15 23:25:30|Guayasamín    |87       |22       |85.23                 |
+|2026-12-15 23:25:20|2026-12-15 23:25:30|10 de Agosto  |84       |27       |88.33                 |
+|2026-12-15 23:25:20|2026-12-15 23:25:30|Maldonado     |81       |21       |86.35                 |
+|2026-12-15 23:25:20|2026-12-15 23:25:30|Mariscal Sucre|77       |18       |82.56                 |
+|2026-12-15 23:25:20|2026-12-15 23:25:30|Simón Bolívar |76       |22       |85.96                 |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|10 de Agosto  |345      |84       |81.93                 |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Guayasamín    |336      |88       |82.91                 |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Maldonado     |334      |83       |81.35                 |
+|2026-12-15 23:25:10|2026-12-15 23:25:20|Simón Bolívar |325      |91       |85.72                 |
++-------------------+-------------------+--------------+---------+---------+----------------------+
+only showing top 10 rows
+[PRODUCTOR] lote_0000000005005501.json: 500 eventos
+26/12/15 23:25:30 WARN DAGScheduler: Failed to cancel job group 5b3c2254-26ca-4a80-90c0-0398e17ddf9e. Cannot find active jobs for it.
+26/12/15 23:25:30 WARN DAGScheduler: Failed to cancel job group 5b3c2254-26ca-4a80-90c0-0398e17ddf9e. Cannot find active jobs for it.
+26/12/15 23:26:09 WARN DAGScheduler: Failed to cancel job group 74c51060-2762-47e5-80a7-0fb2836422b8. Cannot find active jobs for it.
+26/12/15 23:26:09 WARN DAGScheduler: Failed to cancel job group 74c51060-2762-47e5-80a7-0fb2836422b8. Cannot find active jobs for it.
+26/12/15 23:26:09 WARN DAGScheduler: Failed to cancel job group 93bcb643-d095-490a-8cf4-a4cb4b8e5f76. Cannot find active jobs for it.
+26/12/15 23:26:09 WARN DAGScheduler: Failed to cancel job group 93bcb643-d095-490a-8cf4-a4cb4b8e5f76. Cannot find active jobs for it.
+26/12/15 23:26:09 WARN DAGScheduler: Failed to cancel job group 5696163c-131f-4de2-936f-96497fe0c720. Cannot find active jobs for it.
+26/12/15 23:26:09 WARN DAGScheduler: Failed to cancel job group 5696163c-131f-4de2-936f-96497fe0c720. Cannot find active jobs for it.
+26/12/15 23:26:09 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/15 23:26:09 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/15 23:26:09 WARN ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+26/12/15 23:26:15 WARN DAGScheduler: Failed to cancel job group 6be457dc-afd5-4999-a600-ac6df2c4ad3f. Cannot find active jobs for it.
+26/12/15 23:26:15 WARN DAGScheduler: Failed to cancel job group 6be457dc-afd5-4999-a600-ac6df2c4ad3f. Cannot find active jobs for it.
+26/12/15 23:26:15 WARN DAGScheduler: Failed to cancel job group b12eadfb-5cf2-4cd9-a4fd-05ff5fe3383f. Cannot find active jobs for it.
+26/12/15 23:26:15 WARN DAGScheduler: Failed to cancel job group b12eadfb-5cf2-4cd9-a4fd-05ff5fe3383f. Cannot find active jobs for it.
+26/12/15 23:26:15 WARN DAGScheduler: Failed to cancel job group f204f6bf-05f7-4ab2-a499-a5c5c157a444. Cannot find active jobs for it.
+26/12/15 23:26:15 WARN DAGScheduler: Failed to cancel job group f204f6bf-05f7-4ab2-a499-a5c5c157a444. Cannot find active jobs for it.
+[PRUEBA] Reinicio con los mismos checkpoints, sin reprocesar archivos.
+{
+  "pyspark": "4.0.5",
+  "lotes": 12,
+  "eventos_por_lote": 500,
+  "intervalo_seg": 2,
+  "trigger_seg": 3,
+  "ciclos_monitoreo": 4,
+  "tiempo_observacion_seg": 67.699,
+  "duracion_media_micro_lote_ms": 562.25,
+  "eventos_principales": 6000,
+  "eventos_control": 2,
+  "eventos_totales": 6002,
+  "alertas_esperadas": 1569,
+  "alertas_persistidas": 1569,
+  "cuarentena_esperada": 75,
+  "cuarentena_persistida": 75,
+  "motivos_cuarentena": {
+    "error_radar": 73,
+    "sector_invalido": 1,
+    "fecha_invalida": 1
+  },
+  "ventanas_cerradas": 18,
+  "eventos_validos_principales": 5925,
+  "eventos_en_ventanas_cerradas": 5925,
+  "eventos_tardios_descartados_por_watermark": 1,
+  "id_tardio": 5006002,
+  "tardio_en_alertas": true,
+  "reinicio_sin_duplicados": true,
+  "latencia_commit_muestras": 1568,
+  "latencia_commit_promedio_seg": 2.006,
+  "latencia_commit_max_seg": 3.306
+}
+Evidencias: /workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/streaming/evidencias/validacion_clase

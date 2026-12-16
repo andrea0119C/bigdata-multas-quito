@@ -1,0 +1,5 @@
+ciclo,batchId,numInputRows,batchDuration_ms
+1,0,0,11
+2,0,0,11
+3,0,500,15527
+4,2,1000,3201

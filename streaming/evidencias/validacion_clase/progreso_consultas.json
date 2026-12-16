@@ -1,0 +1,2060 @@
+{
+  "primera_ejecucion": {
+    "alertas": [
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:01.472Z",
+        "batchId": 0,
+        "batchDuration": 12,
+        "durationMs": {
+          "latestOffset": 6,
+          "triggerExecution": 11
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "None",
+            "endOffset": "None",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:03.000Z",
+        "batchId": 0,
+        "batchDuration": 1984,
+        "durationMs": {
+          "addBatch": 1508,
+          "commitOffsets": 190,
+          "getBatch": 49,
+          "latestOffset": 62,
+          "queryPlanning": 112,
+          "triggerExecution": 1984,
+          "walCommit": 51
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "None",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 139,
+            "inputRowsPerSecond": 90.96858638743456,
+            "processedRowsPerSecond": 70.06048387096774,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 139,
+        "inputRowsPerSecond": 90.96858638743456,
+        "processedRowsPerSecond": 70.06048387096774,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:06.000Z",
+        "batchId": 1,
+        "batchDuration": 549,
+        "durationMs": {
+          "addBatch": 362,
+          "commitOffsets": 38,
+          "getBatch": 16,
+          "latestOffset": 46,
+          "queryPlanning": 34,
+          "triggerExecution": 549,
+          "walCommit": 48
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 0}",
+            "endOffset": "{'logOffset': 1}",
+            "latestOffset": "None",
+            "numInputRows": 264,
+            "inputRowsPerSecond": 88.0,
+            "processedRowsPerSecond": 480.87431693989066,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 264,
+        "inputRowsPerSecond": 88.0,
+        "processedRowsPerSecond": 480.87431693989066,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:09.000Z",
+        "batchId": 2,
+        "batchDuration": 367,
+        "durationMs": {
+          "addBatch": 239,
+          "commitOffsets": 31,
+          "getBatch": 9,
+          "latestOffset": 36,
+          "queryPlanning": 17,
+          "triggerExecution": 367,
+          "walCommit": 32
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 1}",
+            "endOffset": "{'logOffset': 2}",
+            "latestOffset": "None",
+            "numInputRows": 130,
+            "inputRowsPerSecond": 43.333333333333336,
+            "processedRowsPerSecond": 354.2234332425068,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 130,
+        "inputRowsPerSecond": 43.333333333333336,
+        "processedRowsPerSecond": 354.2234332425068,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:12.000Z",
+        "batchId": 3,
+        "batchDuration": 465,
+        "durationMs": {
+          "addBatch": 304,
+          "commitOffsets": 32,
+          "getBatch": 19,
+          "latestOffset": 43,
+          "queryPlanning": 26,
+          "triggerExecution": 465,
+          "walCommit": 32
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 2}",
+            "endOffset": "{'logOffset': 3}",
+            "latestOffset": "None",
+            "numInputRows": 264,
+            "inputRowsPerSecond": 88.0,
+            "processedRowsPerSecond": 567.741935483871,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 264,
+        "inputRowsPerSecond": 88.0,
+        "processedRowsPerSecond": 567.741935483871,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:15.000Z",
+        "batchId": 4,
+        "batchDuration": 372,
+        "durationMs": {
+          "addBatch": 234,
+          "commitOffsets": 38,
+          "getBatch": 11,
+          "latestOffset": 39,
+          "queryPlanning": 16,
+          "triggerExecution": 372,
+          "walCommit": 32
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 3}",
+            "endOffset": "{'logOffset': 4}",
+            "latestOffset": "None",
+            "numInputRows": 146,
+            "inputRowsPerSecond": 48.666666666666664,
+            "processedRowsPerSecond": 392.4731182795699,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 146,
+        "inputRowsPerSecond": 48.666666666666664,
+        "processedRowsPerSecond": 392.4731182795699,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:18.000Z",
+        "batchId": 5,
+        "batchDuration": 435,
+        "durationMs": {
+          "addBatch": 292,
+          "commitOffsets": 47,
+          "getBatch": 6,
+          "latestOffset": 41,
+          "queryPlanning": 12,
+          "triggerExecution": 435,
+          "walCommit": 36
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 4}",
+            "endOffset": "{'logOffset': 5}",
+            "latestOffset": "None",
+            "numInputRows": 137,
+            "inputRowsPerSecond": 45.666666666666664,
+            "processedRowsPerSecond": 314.9425287356322,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 137,
+        "inputRowsPerSecond": 45.666666666666664,
+        "processedRowsPerSecond": 314.9425287356322,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:21.001Z",
+        "batchId": 6,
+        "batchDuration": 411,
+        "durationMs": {
+          "addBatch": 266,
+          "commitOffsets": 49,
+          "getBatch": 8,
+          "latestOffset": 34,
+          "queryPlanning": 15,
+          "triggerExecution": 411,
+          "walCommit": 36
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 5}",
+            "endOffset": "{'logOffset': 6}",
+            "latestOffset": "None",
+            "numInputRows": 276,
+            "inputRowsPerSecond": 91.96934355214928,
+            "processedRowsPerSecond": 671.5328467153286,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 276,
+        "inputRowsPerSecond": 91.96934355214928,
+        "processedRowsPerSecond": 671.5328467153286,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:24.000Z",
+        "batchId": 7,
+        "batchDuration": 356,
+        "durationMs": {
+          "addBatch": 228,
+          "commitOffsets": 29,
+          "getBatch": 5,
+          "latestOffset": 37,
+          "queryPlanning": 17,
+          "triggerExecution": 356,
+          "walCommit": 37
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 6}",
+            "endOffset": "{'logOffset': 7}",
+            "latestOffset": "None",
+            "numInputRows": 151,
+            "inputRowsPerSecond": 50.350116705568524,
+            "processedRowsPerSecond": 424.15730337078656,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 151,
+        "inputRowsPerSecond": 50.350116705568524,
+        "processedRowsPerSecond": 424.15730337078656,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:27.000Z",
+        "batchId": 8,
+        "batchDuration": 388,
+        "durationMs": {
+          "addBatch": 258,
+          "commitOffsets": 32,
+          "getBatch": 4,
+          "latestOffset": 41,
+          "queryPlanning": 14,
+          "triggerExecution": 388,
+          "walCommit": 37
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 7}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 136,
+            "inputRowsPerSecond": 45.333333333333336,
+            "processedRowsPerSecond": 350.5154639175258,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 136,
+        "inputRowsPerSecond": 45.333333333333336,
+        "processedRowsPerSecond": 350.5154639175258,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:39.000Z",
+        "batchId": 9,
+        "batchDuration": 4,
+        "durationMs": {
+          "latestOffset": 4,
+          "triggerExecution": 4
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:25:48.000Z",
+        "batchId": 9,
+        "batchDuration": 328,
+        "durationMs": {
+          "addBatch": 195,
+          "commitOffsets": 32,
+          "getBatch": 6,
+          "latestOffset": 42,
+          "queryPlanning": 15,
+          "triggerExecution": 328,
+          "walCommit": 33
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 9}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "74c51060-2762-47e5-80a7-0fb2836422b8",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:26:00.000Z",
+        "batchId": 10,
+        "batchDuration": 357,
+        "durationMs": {
+          "addBatch": 239,
+          "commitOffsets": 39,
+          "getBatch": 6,
+          "latestOffset": 31,
+          "queryPlanning": 12,
+          "triggerExecution": 357,
+          "walCommit": 29
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 9}",
+            "endOffset": "{'logOffset': 10}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.3333333333333333,
+            "processedRowsPerSecond": 2.801120448179272,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.3333333333333333,
+        "processedRowsPerSecond": 2.801120448179272,
+        "observedMetrics": {}
+      }
+    ],
+    "cuarentena": [
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:01.514Z",
+        "batchId": 0,
+        "batchDuration": 2,
+        "durationMs": {
+          "latestOffset": 2,
+          "triggerExecution": 2
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "None",
+            "endOffset": "None",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:03.000Z",
+        "batchId": 0,
+        "batchDuration": 1983,
+        "durationMs": {
+          "addBatch": 1518,
+          "commitOffsets": 178,
+          "getBatch": 50,
+          "latestOffset": 61,
+          "queryPlanning": 112,
+          "triggerExecution": 1981,
+          "walCommit": 51
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "None",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 336.47375504710635,
+            "processedRowsPerSecond": 252.14321734745334,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 336.47375504710635,
+        "processedRowsPerSecond": 252.14321734745334,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:06.002Z",
+        "batchId": 1,
+        "batchDuration": 450,
+        "durationMs": {
+          "addBatch": 272,
+          "commitOffsets": 31,
+          "getBatch": 21,
+          "latestOffset": 50,
+          "queryPlanning": 30,
+          "triggerExecution": 450,
+          "walCommit": 44
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 0}",
+            "endOffset": "{'logOffset': 1}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 333.11125916055965,
+            "processedRowsPerSecond": 2222.222222222222,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 333.11125916055965,
+        "processedRowsPerSecond": 2222.222222222222,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:09.000Z",
+        "batchId": 2,
+        "batchDuration": 325,
+        "durationMs": {
+          "addBatch": 198,
+          "commitOffsets": 31,
+          "getBatch": 11,
+          "latestOffset": 38,
+          "queryPlanning": 16,
+          "triggerExecution": 325,
+          "walCommit": 28
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 1}",
+            "endOffset": "{'logOffset': 2}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.7778519012675,
+            "processedRowsPerSecond": 1538.4615384615383,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.7778519012675,
+        "processedRowsPerSecond": 1538.4615384615383,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:12.000Z",
+        "batchId": 3,
+        "batchDuration": 418,
+        "durationMs": {
+          "addBatch": 239,
+          "commitOffsets": 61,
+          "getBatch": 15,
+          "latestOffset": 42,
+          "queryPlanning": 21,
+          "triggerExecution": 418,
+          "walCommit": 38
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 2}",
+            "endOffset": "{'logOffset': 3}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 333.3333333333333,
+            "processedRowsPerSecond": 2392.3444976076557,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 333.3333333333333,
+        "processedRowsPerSecond": 2392.3444976076557,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:15.001Z",
+        "batchId": 4,
+        "batchDuration": 335,
+        "durationMs": {
+          "addBatch": 187,
+          "commitOffsets": 49,
+          "getBatch": 9,
+          "latestOffset": 35,
+          "queryPlanning": 18,
+          "triggerExecution": 335,
+          "walCommit": 34
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 3}",
+            "endOffset": "{'logOffset': 4}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.61112962345885,
+            "processedRowsPerSecond": 1492.5373134328358,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.61112962345885,
+        "processedRowsPerSecond": 1492.5373134328358,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:18.001Z",
+        "batchId": 5,
+        "batchDuration": 363,
+        "durationMs": {
+          "addBatch": 234,
+          "commitOffsets": 34,
+          "getBatch": 4,
+          "latestOffset": 42,
+          "queryPlanning": 11,
+          "triggerExecution": 363,
+          "walCommit": 35
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 4}",
+            "endOffset": "{'logOffset': 5}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.66666666666666,
+            "processedRowsPerSecond": 1377.4104683195592,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.66666666666666,
+        "processedRowsPerSecond": 1377.4104683195592,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:21.000Z",
+        "batchId": 6,
+        "batchDuration": 335,
+        "durationMs": {
+          "addBatch": 185,
+          "commitOffsets": 54,
+          "getBatch": 6,
+          "latestOffset": 36,
+          "queryPlanning": 14,
+          "triggerExecution": 335,
+          "walCommit": 37
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 5}",
+            "endOffset": "{'logOffset': 6}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 333.4444814938313,
+            "processedRowsPerSecond": 2985.0746268656717,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 333.4444814938313,
+        "processedRowsPerSecond": 2985.0746268656717,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:24.001Z",
+        "batchId": 7,
+        "batchDuration": 326,
+        "durationMs": {
+          "addBatch": 183,
+          "commitOffsets": 44,
+          "getBatch": 9,
+          "latestOffset": 35,
+          "queryPlanning": 13,
+          "triggerExecution": 325,
+          "walCommit": 36
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 6}",
+            "endOffset": "{'logOffset': 7}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.61112962345885,
+            "processedRowsPerSecond": 1533.7423312883434,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.61112962345885,
+        "processedRowsPerSecond": 1533.7423312883434,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:27.000Z",
+        "batchId": 8,
+        "batchDuration": 372,
+        "durationMs": {
+          "addBatch": 242,
+          "commitOffsets": 31,
+          "getBatch": 3,
+          "latestOffset": 45,
+          "queryPlanning": 12,
+          "triggerExecution": 371,
+          "walCommit": 35
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 7}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.72224074691565,
+            "processedRowsPerSecond": 1344.0860215053763,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.72224074691565,
+        "processedRowsPerSecond": 1344.0860215053763,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:39.000Z",
+        "batchId": 9,
+        "batchDuration": 4,
+        "durationMs": {
+          "latestOffset": 4,
+          "triggerExecution": 4
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:25:48.000Z",
+        "batchId": 9,
+        "batchDuration": 333,
+        "durationMs": {
+          "addBatch": 203,
+          "commitOffsets": 32,
+          "getBatch": 5,
+          "latestOffset": 45,
+          "queryPlanning": 9,
+          "triggerExecution": 333,
+          "walCommit": 38
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 9}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.3333333333333333,
+            "processedRowsPerSecond": 3.003003003003003,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.3333333333333333,
+        "processedRowsPerSecond": 3.003003003003003,
+        "observedMetrics": {}
+      },
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "93bcb643-d095-490a-8cf4-a4cb4b8e5f76",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:26:00.000Z",
+        "batchId": 10,
+        "batchDuration": 362,
+        "durationMs": {
+          "addBatch": 239,
+          "commitOffsets": 43,
+          "getBatch": 4,
+          "latestOffset": 33,
+          "queryPlanning": 10,
+          "triggerExecution": 362,
+          "walCommit": 31
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 9}",
+            "endOffset": "{'logOffset': 10}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.33344448149383127,
+            "processedRowsPerSecond": 2.7624309392265194,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.33344448149383127,
+        "processedRowsPerSecond": 2.7624309392265194,
+        "observedMetrics": {}
+      }
+    ],
+    "ventanas": [
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:01.627Z",
+        "batchId": 0,
+        "batchDuration": 2,
+        "durationMs": {
+          "latestOffset": 2,
+          "triggerExecution": 2
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "None",
+            "endOffset": "None",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:03.000Z",
+        "batchId": 0,
+        "batchDuration": 2381,
+        "durationMs": {
+          "addBatch": 1899,
+          "commitOffsets": 35,
+          "getBatch": 40,
+          "latestOffset": 66,
+          "queryPlanning": 270,
+          "triggerExecution": 2380,
+          "walCommit": 60
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:01.942Z",
+          "max": "2026-12-16T04:25:01.942Z",
+          "min": "2026-12-16T04:25:01.942Z",
+          "watermark": "1970-01-01T00:00:00.000Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 6,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 62,
+            "allRemovalsTimeMs": 92,
+            "commitTimeMs": 50,
+            "memoryUsedBytes": 2128,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 0,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 1840
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "None",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 364.1660597232338,
+            "processedRowsPerSecond": 209.99580008399835,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 364.1660597232338,
+        "processedRowsPerSecond": 209.99580008399835,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:06.000Z",
+        "batchId": 1,
+        "batchDuration": 710,
+        "durationMs": {
+          "addBatch": 502,
+          "commitOffsets": 41,
+          "getBatch": 23,
+          "latestOffset": 54,
+          "queryPlanning": 40,
+          "triggerExecution": 710,
+          "walCommit": 48
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:04.960Z",
+          "max": "2026-12-16T04:25:05.961Z",
+          "min": "2026-12-16T04:25:03.952Z",
+          "watermark": "2026-12-16T04:24:51.942Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 6,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 37,
+            "allRemovalsTimeMs": 15,
+            "commitTimeMs": 56,
+            "memoryUsedBytes": 3320,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 4,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 1784
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 0}",
+            "endOffset": "{'logOffset': 1}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 333.3333333333333,
+            "processedRowsPerSecond": 1408.4507042253522,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 333.3333333333333,
+        "processedRowsPerSecond": 1408.4507042253522,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:09.001Z",
+        "batchId": 2,
+        "batchDuration": 481,
+        "durationMs": {
+          "addBatch": 326,
+          "commitOffsets": 45,
+          "getBatch": 6,
+          "latestOffset": 39,
+          "queryPlanning": 31,
+          "triggerExecution": 481,
+          "walCommit": 32
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:07.967Z",
+          "max": "2026-12-16T04:25:07.967Z",
+          "min": "2026-12-16T04:25:07.967Z",
+          "watermark": "2026-12-16T04:24:55.961Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 6,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 19,
+            "allRemovalsTimeMs": 15,
+            "commitTimeMs": 49,
+            "memoryUsedBytes": 3264,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 8,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 1784
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 1}",
+            "endOffset": "{'logOffset': 2}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.61112962345885,
+            "processedRowsPerSecond": 1039.5010395010395,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.61112962345885,
+        "processedRowsPerSecond": 1039.5010395010395,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:12.000Z",
+        "batchId": 3,
+        "batchDuration": 674,
+        "durationMs": {
+          "addBatch": 495,
+          "commitOffsets": 39,
+          "getBatch": 17,
+          "latestOffset": 43,
+          "queryPlanning": 40,
+          "triggerExecution": 673,
+          "walCommit": 36
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:10.975Z",
+          "max": "2026-12-16T04:25:11.981Z",
+          "min": "2026-12-16T04:25:09.974Z",
+          "watermark": "2026-12-16T04:24:57.967Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 12,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 22,
+            "allRemovalsTimeMs": 16,
+            "commitTimeMs": 62,
+            "memoryUsedBytes": 4776,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 12,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3296
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 2}",
+            "endOffset": "{'logOffset': 3}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 333.4444814938313,
+            "processedRowsPerSecond": 1483.6795252225518,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 333.4444814938313,
+        "processedRowsPerSecond": 1483.6795252225518,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:15.000Z",
+        "batchId": 4,
+        "batchDuration": 455,
+        "durationMs": {
+          "addBatch": 316,
+          "commitOffsets": 36,
+          "getBatch": 9,
+          "latestOffset": 37,
+          "queryPlanning": 21,
+          "triggerExecution": 455,
+          "walCommit": 35
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:13.991Z",
+          "max": "2026-12-16T04:25:13.991Z",
+          "min": "2026-12-16T04:25:13.991Z",
+          "watermark": "2026-12-16T04:25:01.981Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 23,
+            "allRemovalsTimeMs": 19,
+            "commitTimeMs": 47,
+            "memoryUsedBytes": 5088,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 16,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3392
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 3}",
+            "endOffset": "{'logOffset': 4}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.66666666666666,
+            "processedRowsPerSecond": 1098.901098901099,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.66666666666666,
+        "processedRowsPerSecond": 1098.901098901099,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:18.001Z",
+        "batchId": 5,
+        "batchDuration": 509,
+        "durationMs": {
+          "addBatch": 372,
+          "commitOffsets": 31,
+          "getBatch": 9,
+          "latestOffset": 43,
+          "queryPlanning": 22,
+          "triggerExecution": 509,
+          "walCommit": 31
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:15.998Z",
+          "max": "2026-12-16T04:25:15.998Z",
+          "min": "2026-12-16T04:25:15.998Z",
+          "watermark": "2026-12-16T04:25:03.991Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 22,
+            "allRemovalsTimeMs": 13,
+            "commitTimeMs": 70,
+            "memoryUsedBytes": 5184,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 20,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3392
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 4}",
+            "endOffset": "{'logOffset': 5}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.61112962345885,
+            "processedRowsPerSecond": 982.3182711198428,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.61112962345885,
+        "processedRowsPerSecond": 982.3182711198428,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:21.000Z",
+        "batchId": 6,
+        "batchDuration": 544,
+        "durationMs": {
+          "addBatch": 410,
+          "commitOffsets": 26,
+          "getBatch": 8,
+          "latestOffset": 37,
+          "queryPlanning": 26,
+          "triggerExecution": 543,
+          "walCommit": 33
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:19.014Z",
+          "max": "2026-12-16T04:25:20.022Z",
+          "min": "2026-12-16T04:25:18.012Z",
+          "watermark": "2026-12-16T04:25:05.998Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 18,
+            "numRowsUpdated": 12,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 22,
+            "allRemovalsTimeMs": 14,
+            "commitTimeMs": 52,
+            "memoryUsedBytes": 6672,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 24,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 4880
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 5}",
+            "endOffset": "{'logOffset': 6}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 333.4444814938313,
+            "processedRowsPerSecond": 1838.2352941176468,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 333.4444814938313,
+        "processedRowsPerSecond": 1838.2352941176468,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:24.000Z",
+        "batchId": 7,
+        "batchDuration": 456,
+        "durationMs": {
+          "addBatch": 305,
+          "commitOffsets": 46,
+          "getBatch": 7,
+          "latestOffset": 35,
+          "queryPlanning": 23,
+          "triggerExecution": 456,
+          "walCommit": 34
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:22.042Z",
+          "max": "2026-12-16T04:25:22.042Z",
+          "min": "2026-12-16T04:25:22.042Z",
+          "watermark": "2026-12-16T04:25:10.022Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 6,
+            "allUpdatesTimeMs": 26,
+            "allRemovalsTimeMs": 17,
+            "commitTimeMs": 44,
+            "memoryUsedBytes": 6736,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 28,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3456
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 6}",
+            "endOffset": "{'logOffset': 7}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.66666666666666,
+            "processedRowsPerSecond": 1096.4912280701753,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.66666666666666,
+        "processedRowsPerSecond": 1096.4912280701753,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:27.000Z",
+        "batchId": 8,
+        "batchDuration": 486,
+        "durationMs": {
+          "addBatch": 348,
+          "commitOffsets": 33,
+          "getBatch": 10,
+          "latestOffset": 39,
+          "queryPlanning": 22,
+          "triggerExecution": 486,
+          "walCommit": 33
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:24.054Z",
+          "max": "2026-12-16T04:25:24.054Z",
+          "min": "2026-12-16T04:25:24.054Z",
+          "watermark": "2026-12-16T04:25:12.042Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 19,
+            "allRemovalsTimeMs": 13,
+            "commitTimeMs": 44,
+            "memoryUsedBytes": 5248,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 32,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3392
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 7}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 166.66666666666666,
+            "processedRowsPerSecond": 1028.80658436214,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 166.66666666666666,
+        "processedRowsPerSecond": 1028.80658436214,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:30.000Z",
+        "batchId": 9,
+        "batchDuration": 332,
+        "durationMs": {
+          "addBatch": 245,
+          "commitOffsets": 25,
+          "getBatch": 0,
+          "latestOffset": 4,
+          "queryPlanning": 29,
+          "triggerExecution": 332,
+          "walCommit": 26
+        },
+        "eventTime": {
+          "watermark": "2026-12-16T04:25:14.054Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 2,
+            "allRemovalsTimeMs": 38,
+            "commitTimeMs": 62,
+            "memoryUsedBytes": 4608,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 36,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3392
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:42.000Z",
+        "batchId": 10,
+        "batchDuration": 4,
+        "durationMs": {
+          "latestOffset": 4,
+          "triggerExecution": 4
+        },
+        "eventTime": {
+          "watermark": "2026-12-16T04:25:14.054Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 2,
+            "allRemovalsTimeMs": 38,
+            "commitTimeMs": 62,
+            "memoryUsedBytes": 4608,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 36,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3392
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:48.000Z",
+        "batchId": 10,
+        "batchDuration": 408,
+        "durationMs": {
+          "addBatch": 279,
+          "commitOffsets": 25,
+          "getBatch": 7,
+          "latestOffset": 38,
+          "queryPlanning": 21,
+          "triggerExecution": 407,
+          "walCommit": 34
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:25:45.054Z",
+          "max": "2026-12-16T04:25:45.054Z",
+          "min": "2026-12-16T04:25:45.054Z",
+          "watermark": "2026-12-16T04:25:14.054Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 13,
+            "numRowsUpdated": 1,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 11,
+            "allRemovalsTimeMs": 13,
+            "commitTimeMs": 54,
+            "memoryUsedBytes": 4856,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 40,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3640
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 9}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.3333333333333333,
+            "processedRowsPerSecond": 2.450980392156863,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.3333333333333333,
+        "processedRowsPerSecond": 2.450980392156863,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:25:51.000Z",
+        "batchId": 11,
+        "batchDuration": 229,
+        "durationMs": {
+          "addBatch": 168,
+          "commitOffsets": 21,
+          "getBatch": 0,
+          "latestOffset": 3,
+          "queryPlanning": 13,
+          "triggerExecution": 229,
+          "walCommit": 21
+        },
+        "eventTime": {
+          "watermark": "2026-12-16T04:25:35.054Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 1,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 12,
+            "allUpdatesTimeMs": 0,
+            "allRemovalsTimeMs": 21,
+            "commitTimeMs": 36,
+            "memoryUsedBytes": 4568,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 44,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 728
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 9}",
+            "endOffset": "{'logOffset': 9}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "5696163c-131f-4de2-936f-96497fe0c720",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:26:00.000Z",
+        "batchId": 12,
+        "batchDuration": 437,
+        "durationMs": {
+          "addBatch": 325,
+          "commitOffsets": 28,
+          "getBatch": 7,
+          "latestOffset": 29,
+          "queryPlanning": 18,
+          "triggerExecution": 437,
+          "walCommit": 30
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:24:01.942Z",
+          "max": "2026-12-16T04:24:01.942Z",
+          "min": "2026-12-16T04:24:01.942Z",
+          "watermark": "2026-12-16T04:25:35.054Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 1,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 2,
+            "allRemovalsTimeMs": 16,
+            "commitTimeMs": 62,
+            "memoryUsedBytes": 1416,
+            "numRowsDroppedByWatermark": 1,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 48,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 488
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 9}",
+            "endOffset": "{'logOffset': 10}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.3333333333333333,
+            "processedRowsPerSecond": 2.288329519450801,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.3333333333333333,
+        "processedRowsPerSecond": 2.288329519450801,
+        "observedMetrics": {}
+      }
+    ]
+  },
+  "recuperacion": {
+    "alertas": [
+      {
+        "id": "8ab198af-00e2-4cf6-b4b1-a0da47300682",
+        "runId": "6be457dc-afd5-4999-a600-ac6df2c4ad3f",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:26:09.829Z",
+        "batchId": 11,
+        "batchDuration": 2,
+        "durationMs": {
+          "latestOffset": 2,
+          "triggerExecution": 2
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 10}",
+            "endOffset": "{'logOffset': 10}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ],
+    "cuarentena": [
+      {
+        "id": "eefcebf7-8122-4f6f-81da-e0cea99c3ac1",
+        "runId": "b12eadfb-5cf2-4cd9-a4fd-05ff5fe3383f",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:26:09.829Z",
+        "batchId": 11,
+        "batchDuration": 2,
+        "durationMs": {
+          "latestOffset": 1,
+          "triggerExecution": 2
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 10}",
+            "endOffset": "{'logOffset': 10}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ],
+    "ventanas": [
+      {
+        "id": "8d576307-78b6-40bc-b8f2-d80efcb583ea",
+        "runId": "f204f6bf-05f7-4ab2-a499-a5c5c157a444",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:26:09.829Z",
+        "batchId": 13,
+        "batchDuration": 2,
+        "durationMs": {
+          "latestOffset": 1,
+          "triggerExecution": 2
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/inbox]",
+            "startOffset": "{'logOffset': 10}",
+            "endOffset": "{'logOffset': 10}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/workspace/scratch/6ab0350c34c5/work/bigdata-multas-quito-main/data/streaming/validacion_clase/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ]
+  }
+}

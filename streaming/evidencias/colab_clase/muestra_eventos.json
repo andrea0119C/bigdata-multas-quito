@@ -1,0 +1,62 @@
+[
+  {
+    "id_multa": 5000001,
+    "placa_hash": "335543d249a3e083",
+    "fecha_hora": "2026-12-16T04:33:23.392+00:00",
+    "sector_vial": "Ruta Viva",
+    "tipo_infraccion": "Exceso Velocidad",
+    "velocidad_kmh": 105,
+    "valor_multa_usd": 350.9,
+    "estado_pago": "Pagada"
+  },
+  {
+    "id_multa": 5000002,
+    "placa_hash": "c03f71740fcf7fad",
+    "fecha_hora": "2026-12-16T04:33:23.392+00:00",
+    "sector_vial": "Simón Bolívar",
+    "tipo_infraccion": "Exceso Velocidad",
+    "velocidad_kmh": 110,
+    "valor_multa_usd": 295.24,
+    "estado_pago": "Pendiente"
+  },
+  {
+    "id_multa": 5000003,
+    "placa_hash": "501c816f476ec645",
+    "fecha_hora": "2026-12-16T04:33:23.392+00:00",
+    "sector_vial": "Simón Bolívar",
+    "tipo_infraccion": "Exceso Velocidad",
+    "velocidad_kmh": 135,
+    "valor_multa_usd": 161.17,
+    "estado_pago": "Pagada"
+  },
+  {
+    "id_multa": 5000004,
+    "placa_hash": "07c94cab0453adbf",
+    "fecha_hora": "2026-12-16T04:33:23.392+00:00",
+    "sector_vial": "Mariscal Sucre",
+    "tipo_infraccion": "Exceso Velocidad",
+    "velocidad_kmh": 280,
+    "valor_multa_usd": 135.14,
+    "estado_pago": "Impugnada"
+  },
+  {
+    "id_multa": 5000005,
+    "placa_hash": "608d35d563362488",
+    "fecha_hora": "2026-12-16T04:33:23.392+00:00",
+    "sector_vial": "Sector inválido",
+    "tipo_infraccion": "Exceso Velocidad",
+    "velocidad_kmh": 130,
+    "valor_multa_usd": 380.15,
+    "estado_pago": "Anulada"
+  },
+  {
+    "id_multa": 5000006,
+    "placa_hash": "5b0e1e39a7b5887a",
+    "fecha_hora": null,
+    "sector_vial": "Maldonado",
+    "tipo_infraccion": "Exceso Velocidad",
+    "velocidad_kmh": 115,
+    "valor_multa_usd": 389.37,
+    "estado_pago": "Impugnada"
+  }
+]

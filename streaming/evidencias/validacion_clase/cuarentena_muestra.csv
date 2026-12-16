@@ -1,0 +1,31 @@
+id_multa,placa_hash,fecha_hora,sector_vial,tipo_infraccion,velocidad_kmh,valor_multa_usd,estado_pago,motivo_cuarentena
+5000004,07c94cab0453adbf,2026-12-15 23:25:01.942000,Mariscal Sucre,Exceso Velocidad,280.0,135.14,Impugnada,error_radar
+5000005,608d35d563362488,2026-12-15 23:25:01.942000,Sector inválido,Exceso Velocidad,130.0,380.15,Anulada,sector_invalido
+5000006,5b0e1e39a7b5887a,,Maldonado,Exceso Velocidad,115.0,389.37,Impugnada,fecha_invalida
+5000223,b70b5a263fc82a10,2026-12-15 23:25:01.942000,Ruta Viva,Exceso Velocidad,256.47,273.2,Anulada,error_radar
+5000269,413ab2f59e66e503,2026-12-15 23:25:01.942000,Mariscal Sucre,Exceso Velocidad,258.42,362.24,Impugnada,error_radar
+5000442,b1d38f13afc34be0,2026-12-15 23:25:01.942000,Mariscal Sucre,Exceso Velocidad,264.85,146.43,Impugnada,error_radar
+5000445,e4c5f5fb492f24fa,2026-12-15 23:25:01.942000,Maldonado,Exceso Velocidad,296.35,130.95,Pendiente,error_radar
+5000471,7ea20852eeca65ab,2026-12-15 23:25:01.942000,Ruta Viva,Exceso Velocidad,314.33,119.47,Impugnada,error_radar
+5000517,a272716cb8c41385,2026-12-15 23:25:03.952000,Maldonado,Exceso Velocidad,268.41,312.09,Anulada,error_radar
+5000519,71111cc23463ce4f,2026-12-15 23:25:03.952000,10 de Agosto,Exceso Velocidad,319.96,298.15,Impugnada,error_radar
+5000648,98669024f1d27df0,2026-12-15 23:25:03.952000,10 de Agosto,Exceso Velocidad,302.31,261.18,Anulada,error_radar
+5000677,35d49fef99c205cf,2026-12-15 23:25:03.952000,10 de Agosto,Exceso Velocidad,297.51,195.7,Impugnada,error_radar
+5000682,cda548db2bf7f6e9,2026-12-15 23:25:03.952000,Maldonado,Exceso Velocidad,280.08,344.31,Anulada,error_radar
+5000793,ab801d2889e338df,2026-12-15 23:25:03.952000,Guayasamín,Exceso Velocidad,303.81,252.44,Pagada,error_radar
+5000884,caba726a40e8147b,2026-12-15 23:25:03.952000,Simón Bolívar,Exceso Velocidad,316.84,433.11,Impugnada,error_radar
+5000901,182e9108452c106a,2026-12-15 23:25:03.952000,Maldonado,Exceso Velocidad,314.9,163.46,Anulada,error_radar
+5000904,93f79df38d09a4de,2026-12-15 23:25:03.952000,10 de Agosto,Exceso Velocidad,267.26,302.23,Pendiente,error_radar
+5000924,01f23454c1cfc28b,2026-12-15 23:25:03.952000,Maldonado,Exceso Velocidad,294.28,59.54,Anulada,error_radar
+5001064,cc7b3af1edaf5344,2026-12-15 23:25:05.961000,10 de Agosto,Exceso Velocidad,317.91,180.52,Pendiente,error_radar
+5001105,32ea278d2bfdf5dd,2026-12-15 23:25:05.961000,Mariscal Sucre,Exceso Velocidad,308.6,116.9,Impugnada,error_radar
+5001112,b9716acd007fa290,2026-12-15 23:25:05.961000,10 de Agosto,Exceso Velocidad,270.3,335.92,Anulada,error_radar
+5001278,eed7c8ccbece77ff,2026-12-15 23:25:05.961000,Simón Bolívar,Exceso Velocidad,262.62,366.33,Anulada,error_radar
+5001378,7c38f44d1ce98cde,2026-12-15 23:25:05.961000,Ruta Viva,Exceso Velocidad,296.57,161.99,Pagada,error_radar
+5001480,167f185639d5f93f,2026-12-15 23:25:05.961000,Simón Bolívar,Exceso Velocidad,313.73,,Impugnada,error_radar
+5001555,d757e6f5fe528663,2026-12-15 23:25:07.967000,Mariscal Sucre,Exceso Velocidad,268.35,253.83,Pendiente,error_radar
+5001974,f54fe249a196cea0,2026-12-15 23:25:07.967000,Ruta Viva,Exceso Velocidad,267.59,388.2,Impugnada,error_radar
+5001992,e2d555bf9744a993,2026-12-15 23:25:07.967000,Guayasamín,Exceso Velocidad,251.24,95.53,Pendiente,error_radar
+5002186,37197c848b4435b3,2026-12-15 23:25:09.974000,10 de Agosto,Exceso Velocidad,310.02,253.38,Pagada,error_radar
+5002248,76fd2f02e95fa0cb,2026-12-15 23:25:09.974000,Guayasamín,Exceso Velocidad,266.82,46.93,Pagada,error_radar
+5002257,3618150c9723a1a7,2026-12-15 23:25:09.974000,Mariscal Sucre,Exceso Velocidad,267.53,92.94,Anulada,error_radar

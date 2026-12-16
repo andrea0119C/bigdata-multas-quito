@@ -1,0 +1,32 @@
+{
+  "pyspark": "4.0.5",
+  "lotes": 12,
+  "eventos_por_lote": 500,
+  "intervalo_seg": 2,
+  "trigger_seg": 3,
+  "ciclos_monitoreo": 4,
+  "tiempo_observacion_seg": 97.315,
+  "duracion_media_micro_lote_ms": 9317,
+  "eventos_principales": 6000,
+  "eventos_control": 2,
+  "eventos_totales": 6002,
+  "alertas_esperadas": 1569,
+  "alertas_persistidas": 1569,
+  "cuarentena_esperada": 75,
+  "cuarentena_persistida": 75,
+  "motivos_cuarentena": {
+    "error_radar": 73,
+    "sector_invalido": 1,
+    "fecha_invalida": 1
+  },
+  "ventanas_cerradas": 18,
+  "eventos_validos_principales": 5925,
+  "eventos_en_ventanas_cerradas": 5925,
+  "eventos_tardios_descartados_por_watermark": 1,
+  "id_tardio": 5006002,
+  "tardio_en_alertas": true,
+  "reinicio_sin_duplicados": true,
+  "latencia_commit_muestras": 1568,
+  "latencia_commit_promedio_seg": 26.005,
+  "latencia_commit_max_seg": 33.19
+}

@@ -1,0 +1,1646 @@
+{
+  "primera_ejecucion": {
+    "alertas": [
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:55:48.664Z",
+        "batchId": 0,
+        "batchDuration": 53,
+        "durationMs": {
+          "latestOffset": 38,
+          "triggerExecution": 48
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "None",
+            "endOffset": "None",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:55:51.000Z",
+        "batchId": 0,
+        "batchDuration": 15275,
+        "durationMs": {
+          "addBatch": 9914,
+          "commitOffsets": 3742,
+          "getBatch": 122,
+          "latestOffset": 728,
+          "queryPlanning": 199,
+          "triggerExecution": 15275,
+          "walCommit": 542
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "None",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 139,
+            "inputRowsPerSecond": 59.503424657534254,
+            "processedRowsPerSecond": 9.099836333878887,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 139,
+        "inputRowsPerSecond": 59.503424657534254,
+        "processedRowsPerSecond": 9.099836333878887,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:56:06.278Z",
+        "batchId": 1,
+        "batchDuration": 10191,
+        "durationMs": {
+          "addBatch": 4207,
+          "commitOffsets": 1706,
+          "getBatch": 715,
+          "latestOffset": 1884,
+          "queryPlanning": 115,
+          "triggerExecution": 10191,
+          "walCommit": 1555
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 0}",
+            "endOffset": "{'logOffset': 1}",
+            "latestOffset": "None",
+            "numInputRows": 264,
+            "inputRowsPerSecond": 17.279748658201335,
+            "processedRowsPerSecond": 25.905210479835148,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 264,
+        "inputRowsPerSecond": 17.279748658201335,
+        "processedRowsPerSecond": 25.905210479835148,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:56:16.473Z",
+        "batchId": 2,
+        "batchDuration": 8322,
+        "durationMs": {
+          "addBatch": 3174,
+          "commitOffsets": 1555,
+          "getBatch": 390,
+          "latestOffset": 1974,
+          "queryPlanning": 102,
+          "triggerExecution": 8322,
+          "walCommit": 1098
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 1}",
+            "endOffset": "{'logOffset': 2}",
+            "latestOffset": "None",
+            "numInputRows": 271,
+            "inputRowsPerSecond": 26.581657675331044,
+            "processedRowsPerSecond": 32.564287430906035,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 271,
+        "inputRowsPerSecond": 26.581657675331044,
+        "processedRowsPerSecond": 32.564287430906035,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:56:24.797Z",
+        "batchId": 3,
+        "batchDuration": 6533,
+        "durationMs": {
+          "addBatch": 2906,
+          "commitOffsets": 464,
+          "getBatch": 696,
+          "latestOffset": 1363,
+          "queryPlanning": 88,
+          "triggerExecution": 6533,
+          "walCommit": 1000
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 2}",
+            "endOffset": "{'logOffset': 3}",
+            "latestOffset": "None",
+            "numInputRows": 269,
+            "inputRowsPerSecond": 32.316194137433925,
+            "processedRowsPerSecond": 41.17557018215215,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 269,
+        "inputRowsPerSecond": 32.316194137433925,
+        "processedRowsPerSecond": 41.17557018215215,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:56:31.333Z",
+        "batchId": 4,
+        "batchDuration": 5656,
+        "durationMs": {
+          "addBatch": 3206,
+          "commitOffsets": 726,
+          "getBatch": 215,
+          "latestOffset": 624,
+          "queryPlanning": 100,
+          "triggerExecution": 5655,
+          "walCommit": 766
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 3}",
+            "endOffset": "{'logOffset': 4}",
+            "latestOffset": "None",
+            "numInputRows": 137,
+            "inputRowsPerSecond": 20.960832313341495,
+            "processedRowsPerSecond": 24.22206506364922,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 137,
+        "inputRowsPerSecond": 20.960832313341495,
+        "processedRowsPerSecond": 24.22206506364922,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:56:36.991Z",
+        "batchId": 5,
+        "batchDuration": 5726,
+        "durationMs": {
+          "addBatch": 3187,
+          "commitOffsets": 583,
+          "getBatch": 193,
+          "latestOffset": 1116,
+          "queryPlanning": 58,
+          "triggerExecution": 5725,
+          "walCommit": 579
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 4}",
+            "endOffset": "{'logOffset': 5}",
+            "latestOffset": "None",
+            "numInputRows": 276,
+            "inputRowsPerSecond": 48.78048780487804,
+            "processedRowsPerSecond": 48.20118756549074,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 276,
+        "inputRowsPerSecond": 48.78048780487804,
+        "processedRowsPerSecond": 48.20118756549074,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:56:42.719Z",
+        "batchId": 6,
+        "batchDuration": 4603,
+        "durationMs": {
+          "addBatch": 2282,
+          "commitOffsets": 487,
+          "getBatch": 171,
+          "latestOffset": 955,
+          "queryPlanning": 59,
+          "triggerExecution": 4603,
+          "walCommit": 634
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 5}",
+            "endOffset": "{'logOffset': 6}",
+            "latestOffset": "None",
+            "numInputRows": 287,
+            "inputRowsPerSecond": 50.10474860335196,
+            "processedRowsPerSecond": 62.35064088637845,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 287,
+        "inputRowsPerSecond": 50.10474860335196,
+        "processedRowsPerSecond": 62.35064088637845,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:56:54.000Z",
+        "batchId": 7,
+        "batchDuration": 2587,
+        "durationMs": {
+          "addBatch": 1290,
+          "commitOffsets": 309,
+          "getBatch": 118,
+          "latestOffset": 525,
+          "queryPlanning": 33,
+          "triggerExecution": 2586,
+          "walCommit": 308
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 6}",
+            "endOffset": "{'logOffset': 7}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "ac86ff50-7158-4e76-8376-4f1c92886ea6",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:57:03.000Z",
+        "batchId": 8,
+        "batchDuration": 2726,
+        "durationMs": {
+          "addBatch": 1361,
+          "commitOffsets": 401,
+          "getBatch": 120,
+          "latestOffset": 487,
+          "queryPlanning": 25,
+          "triggerExecution": 2726,
+          "walCommit": 329
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 7}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.3333333333333333,
+            "processedRowsPerSecond": 0.36683785766691124,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.3333333333333333,
+        "processedRowsPerSecond": 0.36683785766691124,
+        "observedMetrics": {}
+      }
+    ],
+    "cuarentena": [
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:55:49.046Z",
+        "batchId": 0,
+        "batchDuration": 34,
+        "durationMs": {
+          "latestOffset": 34,
+          "triggerExecution": 34
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "None",
+            "endOffset": "None",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:55:51.000Z",
+        "batchId": 0,
+        "batchDuration": 15287,
+        "durationMs": {
+          "addBatch": 10137,
+          "commitOffsets": 3540,
+          "getBatch": 151,
+          "latestOffset": 777,
+          "queryPlanning": 121,
+          "triggerExecution": 15287,
+          "walCommit": 549
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "None",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 255.88536335721597,
+            "processedRowsPerSecond": 32.7075292732387,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 255.88536335721597,
+        "processedRowsPerSecond": 32.7075292732387,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:56:06.290Z",
+        "batchId": 1,
+        "batchDuration": 8405,
+        "durationMs": {
+          "addBatch": 2340,
+          "commitOffsets": 1671,
+          "getBatch": 644,
+          "latestOffset": 1732,
+          "queryPlanning": 132,
+          "triggerExecution": 8405,
+          "walCommit": 1867
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 0}",
+            "endOffset": "{'logOffset': 1}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 65.40222367560497,
+            "processedRowsPerSecond": 118.97679952409281,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 65.40222367560497,
+        "processedRowsPerSecond": 118.97679952409281,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:56:14.709Z",
+        "batchId": 2,
+        "batchDuration": 8329,
+        "durationMs": {
+          "addBatch": 2669,
+          "commitOffsets": 1367,
+          "getBatch": 490,
+          "latestOffset": 2486,
+          "queryPlanning": 105,
+          "triggerExecution": 8329,
+          "walCommit": 1203
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 1}",
+            "endOffset": "{'logOffset': 2}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 118.7789523696401,
+            "processedRowsPerSecond": 120.06243246488172,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 118.7789523696401,
+        "processedRowsPerSecond": 120.06243246488172,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:56:23.040Z",
+        "batchId": 3,
+        "batchDuration": 7113,
+        "durationMs": {
+          "addBatch": 2774,
+          "commitOffsets": 893,
+          "getBatch": 522,
+          "latestOffset": 1934,
+          "queryPlanning": 67,
+          "triggerExecution": 7113,
+          "walCommit": 903
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 2}",
+            "endOffset": "{'logOffset': 3}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 120.03360941063498,
+            "processedRowsPerSecond": 140.58765640376774,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 120.03360941063498,
+        "processedRowsPerSecond": 140.58765640376774,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:56:30.156Z",
+        "batchId": 4,
+        "batchDuration": 3952,
+        "durationMs": {
+          "addBatch": 1729,
+          "commitOffsets": 675,
+          "getBatch": 192,
+          "latestOffset": 781,
+          "queryPlanning": 70,
+          "triggerExecution": 3951,
+          "walCommit": 499
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 3}",
+            "endOffset": "{'logOffset': 4}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 70.26419336706014,
+            "processedRowsPerSecond": 126.51821862348179,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 70.26419336706014,
+        "processedRowsPerSecond": 126.51821862348179,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:56:34.110Z",
+        "batchId": 5,
+        "batchDuration": 5122,
+        "durationMs": {
+          "addBatch": 1885,
+          "commitOffsets": 540,
+          "getBatch": 393,
+          "latestOffset": 1590,
+          "queryPlanning": 46,
+          "triggerExecution": 5121,
+          "walCommit": 653
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 4}",
+            "endOffset": "{'logOffset': 5}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 252.90844714213455,
+            "processedRowsPerSecond": 195.2362358453729,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 252.90844714213455,
+        "processedRowsPerSecond": 195.2362358453729,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:56:39.233Z",
+        "batchId": 6,
+        "batchDuration": 5372,
+        "durationMs": {
+          "addBatch": 2122,
+          "commitOffsets": 674,
+          "getBatch": 304,
+          "latestOffset": 961,
+          "queryPlanning": 80,
+          "triggerExecution": 5371,
+          "walCommit": 1221
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 5}",
+            "endOffset": "{'logOffset': 6}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 195.19812609798944,
+            "processedRowsPerSecond": 186.15040953090096,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 195.19812609798944,
+        "processedRowsPerSecond": 186.15040953090096,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:56:54.000Z",
+        "batchId": 7,
+        "batchDuration": 2176,
+        "durationMs": {
+          "addBatch": 989,
+          "commitOffsets": 384,
+          "getBatch": 71,
+          "latestOffset": 413,
+          "queryPlanning": 26,
+          "triggerExecution": 2176,
+          "walCommit": 290
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 6}",
+            "endOffset": "{'logOffset': 7}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.33344448149383127,
+            "processedRowsPerSecond": 0.45955882352941174,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.33344448149383127,
+        "processedRowsPerSecond": 0.45955882352941174,
+        "observedMetrics": {}
+      },
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "251172d4-a09a-415b-ba59-300631d0c36e",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:57:03.000Z",
+        "batchId": 8,
+        "batchDuration": 2752,
+        "durationMs": {
+          "addBatch": 1331,
+          "commitOffsets": 392,
+          "getBatch": 128,
+          "latestOffset": 539,
+          "queryPlanning": 38,
+          "triggerExecution": 2752,
+          "walCommit": 318
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 7}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.3333333333333333,
+            "processedRowsPerSecond": 0.36337209302325585,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.3333333333333333,
+        "processedRowsPerSecond": 0.36337209302325585,
+        "observedMetrics": {}
+      }
+    ],
+    "ventanas": [
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:55:49.635Z",
+        "batchId": 0,
+        "batchDuration": 35,
+        "durationMs": {
+          "latestOffset": 34,
+          "triggerExecution": 35
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "None",
+            "endOffset": "None",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:55:51.000Z",
+        "batchId": 0,
+        "batchDuration": 20554,
+        "durationMs": {
+          "addBatch": 13148,
+          "commitOffsets": 2133,
+          "getBatch": 212,
+          "latestOffset": 751,
+          "queryPlanning": 3746,
+          "triggerExecution": 20552,
+          "walCommit": 553
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:55:50.258Z",
+          "max": "2026-12-16T04:55:50.258Z",
+          "min": "2026-12-16T04:55:50.258Z",
+          "watermark": "1970-01-01T00:00:00.000Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 6,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 473,
+            "allRemovalsTimeMs": 261,
+            "commitTimeMs": 1883,
+            "memoryUsedBytes": 2128,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 0,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 1840
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "None",
+            "endOffset": "{'logOffset': 0}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 366.3003663003663,
+            "processedRowsPerSecond": 24.3261652233142,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 366.3003663003663,
+        "processedRowsPerSecond": 24.3261652233142,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:11.562Z",
+        "batchId": 1,
+        "batchDuration": 10280,
+        "durationMs": {
+          "addBatch": 4827,
+          "commitOffsets": 1132,
+          "getBatch": 818,
+          "latestOffset": 1414,
+          "queryPlanning": 369,
+          "triggerExecution": 10280,
+          "walCommit": 1692
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:55:53.360Z",
+          "max": "2026-12-16T04:55:54.401Z",
+          "min": "2026-12-16T04:55:52.311Z",
+          "watermark": "2026-12-16T04:55:40.258Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 6,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 602,
+            "allRemovalsTimeMs": 376,
+            "commitTimeMs": 1856,
+            "memoryUsedBytes": 3344,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 4,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 1808
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 0}",
+            "endOffset": "{'logOffset': 1}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 48.63340142009532,
+            "processedRowsPerSecond": 97.2762645914397,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 48.63340142009532,
+        "processedRowsPerSecond": 97.2762645914397,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:21.846Z",
+        "batchId": 2,
+        "batchDuration": 9183,
+        "durationMs": {
+          "addBatch": 4701,
+          "commitOffsets": 533,
+          "getBatch": 255,
+          "latestOffset": 2492,
+          "queryPlanning": 178,
+          "triggerExecution": 9183,
+          "walCommit": 1018
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:55:57.952Z",
+          "max": "2026-12-16T04:55:59.299Z",
+          "min": "2026-12-16T04:55:56.612Z",
+          "watermark": "2026-12-16T04:55:44.401Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 6,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 432,
+            "allRemovalsTimeMs": 147,
+            "commitTimeMs": 1528,
+            "memoryUsedBytes": 3312,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 8,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 1808
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 1}",
+            "endOffset": "{'logOffset': 2}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 97.23842862699338,
+            "processedRowsPerSecond": 108.89687465969727,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 97.23842862699338,
+        "processedRowsPerSecond": 108.89687465969727,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:31.033Z",
+        "batchId": 3,
+        "batchDuration": 5255,
+        "durationMs": {
+          "addBatch": 3217,
+          "commitOffsets": 687,
+          "getBatch": 193,
+          "latestOffset": 527,
+          "queryPlanning": 110,
+          "triggerExecution": 5255,
+          "walCommit": 513
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:56:02.451Z",
+          "max": "2026-12-16T04:56:03.521Z",
+          "min": "2026-12-16T04:56:01.397Z",
+          "watermark": "2026-12-16T04:55:49.299Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 231,
+            "allRemovalsTimeMs": 158,
+            "commitTimeMs": 1064,
+            "memoryUsedBytes": 4224,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 12,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3296
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 2}",
+            "endOffset": "{'logOffset': 3}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 108.8494611951671,
+            "processedRowsPerSecond": 190.29495718363464,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 108.8494611951671,
+        "processedRowsPerSecond": 190.29495718363464,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:36.292Z",
+        "batchId": 4,
+        "batchDuration": 6015,
+        "durationMs": {
+          "addBatch": 3089,
+          "commitOffsets": 898,
+          "getBatch": 207,
+          "latestOffset": 983,
+          "queryPlanning": 116,
+          "triggerExecution": 6015,
+          "walCommit": 714
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:56:07.167Z",
+          "max": "2026-12-16T04:56:08.281Z",
+          "min": "2026-12-16T04:56:06.053Z",
+          "watermark": "2026-12-16T04:55:53.521Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 237,
+            "allRemovalsTimeMs": 153,
+            "commitTimeMs": 860,
+            "memoryUsedBytes": 5056,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 16,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3360
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 3}",
+            "endOffset": "{'logOffset': 4}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 190.15021867275146,
+            "processedRowsPerSecond": 166.2510390689942,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 190.15021867275146,
+        "processedRowsPerSecond": 166.2510390689942,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:42.310Z",
+        "batchId": 5,
+        "batchDuration": 4661,
+        "durationMs": {
+          "addBatch": 2409,
+          "commitOffsets": 532,
+          "getBatch": 142,
+          "latestOffset": 803,
+          "queryPlanning": 125,
+          "triggerExecution": 4661,
+          "walCommit": 643
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:56:10.613Z",
+          "max": "2026-12-16T04:56:10.613Z",
+          "min": "2026-12-16T04:56:10.613Z",
+          "watermark": "2026-12-16T04:55:58.281Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 18,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 248,
+            "allRemovalsTimeMs": 112,
+            "commitTimeMs": 648,
+            "memoryUsedBytes": 6032,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 20,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 4848
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 4}",
+            "endOffset": "{'logOffset': 5}",
+            "latestOffset": "None",
+            "numInputRows": 500,
+            "inputRowsPerSecond": 83.08408109006315,
+            "processedRowsPerSecond": 107.2731173567904,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 500,
+        "inputRowsPerSecond": 83.08408109006315,
+        "processedRowsPerSecond": 107.2731173567904,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:46.974Z",
+        "batchId": 6,
+        "batchDuration": 3489,
+        "durationMs": {
+          "addBatch": 1490,
+          "commitOffsets": 267,
+          "getBatch": 137,
+          "latestOffset": 1108,
+          "queryPlanning": 65,
+          "triggerExecution": 3489,
+          "walCommit": 419
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:56:14.362Z",
+          "max": "2026-12-16T04:56:15.521Z",
+          "min": "2026-12-16T04:56:13.193Z",
+          "watermark": "2026-12-16T04:56:00.613Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 6,
+            "numRowsRemoved": 6,
+            "allUpdatesTimeMs": 122,
+            "allRemovalsTimeMs": 77,
+            "commitTimeMs": 512,
+            "memoryUsedBytes": 6768,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 24,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3520
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 5}",
+            "endOffset": "{'logOffset': 6}",
+            "latestOffset": "None",
+            "numInputRows": 1000,
+            "inputRowsPerSecond": 214.40823327615783,
+            "processedRowsPerSecond": 286.61507595299514,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1000,
+        "inputRowsPerSecond": 214.40823327615783,
+        "processedRowsPerSecond": 286.61507595299514,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:50.465Z",
+        "batchId": 7,
+        "batchDuration": 2997,
+        "durationMs": {
+          "addBatch": 2069,
+          "commitOffsets": 480,
+          "getBatch": 1,
+          "latestOffset": 162,
+          "queryPlanning": 31,
+          "triggerExecution": 2997,
+          "walCommit": 248
+        },
+        "eventTime": {
+          "watermark": "2026-12-16T04:56:05.521Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 12,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 6,
+            "allRemovalsTimeMs": 167,
+            "commitTimeMs": 787,
+            "memoryUsedBytes": 4704,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 28,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3360
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 6}",
+            "endOffset": "{'logOffset': 6}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:54.000Z",
+        "batchId": 8,
+        "batchDuration": 2539,
+        "durationMs": {
+          "addBatch": 1405,
+          "commitOffsets": 315,
+          "getBatch": 73,
+          "latestOffset": 411,
+          "queryPlanning": 43,
+          "triggerExecution": 2539,
+          "walCommit": 290
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:56:53.682Z",
+          "max": "2026-12-16T04:56:53.682Z",
+          "min": "2026-12-16T04:56:53.682Z",
+          "watermark": "2026-12-16T04:56:05.521Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 13,
+            "numRowsUpdated": 1,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 70,
+            "allRemovalsTimeMs": 63,
+            "commitTimeMs": 537,
+            "memoryUsedBytes": 4792,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 32,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 3608
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 6}",
+            "endOffset": "{'logOffset': 7}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 1.8621973929236497,
+            "processedRowsPerSecond": 0.39385584875935403,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 1.8621973929236497,
+        "processedRowsPerSecond": 0.39385584875935403,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:56:57.000Z",
+        "batchId": 9,
+        "batchDuration": 3134,
+        "durationMs": {
+          "addBatch": 2244,
+          "commitOffsets": 427,
+          "getBatch": 0,
+          "latestOffset": 68,
+          "queryPlanning": 25,
+          "triggerExecution": 3133,
+          "walCommit": 365
+        },
+        "eventTime": {
+          "watermark": "2026-12-16T04:56:43.682Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 1,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 12,
+            "allUpdatesTimeMs": 4,
+            "allRemovalsTimeMs": 184,
+            "commitTimeMs": 941,
+            "memoryUsedBytes": 4472,
+            "numRowsDroppedByWatermark": 0,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 36,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 664
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 7}",
+            "endOffset": "{'logOffset': 7}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      },
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "b3e20b56-62d4-41eb-b455-ad601fd46390",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:57:03.000Z",
+        "batchId": 10,
+        "batchDuration": 4909,
+        "durationMs": {
+          "addBatch": 2150,
+          "commitOffsets": 1824,
+          "getBatch": 118,
+          "latestOffset": 420,
+          "queryPlanning": 49,
+          "triggerExecution": 4909,
+          "walCommit": 344
+        },
+        "eventTime": {
+          "avg": "2026-12-16T04:54:50.258Z",
+          "max": "2026-12-16T04:54:50.258Z",
+          "min": "2026-12-16T04:54:50.258Z",
+          "watermark": "2026-12-16T04:56:43.682Z"
+        },
+        "stateOperators": [
+          {
+            "operatorName": "stateStoreSave",
+            "numRowsTotal": 1,
+            "numRowsUpdated": 0,
+            "numRowsRemoved": 0,
+            "allUpdatesTimeMs": 10,
+            "allRemovalsTimeMs": 68,
+            "commitTimeMs": 710,
+            "memoryUsedBytes": 1352,
+            "numRowsDroppedByWatermark": 1,
+            "numShufflePartitions": 2,
+            "numStateStoreInstances": 2,
+            "customMetrics": {
+              "loadedMapCacheHitCount": 40,
+              "loadedMapCacheMissCount": 0,
+              "stateOnCurrentVersionSizeBytes": 488
+            }
+          }
+        ],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 7}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 1,
+            "inputRowsPerSecond": 0.34916201117318435,
+            "processedRowsPerSecond": 0.20370747606437156,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 1,
+        "inputRowsPerSecond": 0.34916201117318435,
+        "processedRowsPerSecond": 0.20370747606437156,
+        "observedMetrics": {}
+      }
+    ]
+  },
+  "recuperacion": {
+    "alertas": [
+      {
+        "id": "803b5f02-96b9-4f46-9674-467b49e7ddd3",
+        "runId": "e56a9659-103c-4bc2-b9c6-060575720ca3",
+        "name": "alertas",
+        "timestamp": "2026-12-16T04:57:35.546Z",
+        "batchId": 9,
+        "batchDuration": 192,
+        "durationMs": {
+          "latestOffset": 190,
+          "triggerExecution": 192
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/alertas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ],
+    "cuarentena": [
+      {
+        "id": "22a26a4e-5dab-4633-b9c9-59516c80eae8",
+        "runId": "adb44587-4d55-4229-adc2-f7ed2f0b318a",
+        "name": "cuarentena",
+        "timestamp": "2026-12-16T04:57:35.638Z",
+        "batchId": 9,
+        "batchDuration": 203,
+        "durationMs": {
+          "latestOffset": 201,
+          "triggerExecution": 203
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/cuarentena.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ],
+    "ventanas": [
+      {
+        "id": "cc0acb30-d19d-4631-82f5-a916d8948540",
+        "runId": "d2a2927e-c20f-4099-8fb0-7b784be5dd38",
+        "name": "ventanas",
+        "timestamp": "2026-12-16T04:57:36.123Z",
+        "batchId": 11,
+        "batchDuration": 306,
+        "durationMs": {
+          "latestOffset": 305,
+          "triggerExecution": 306
+        },
+        "eventTime": {},
+        "stateOperators": [],
+        "sources": [
+          {
+            "description": "FileStreamSource[file:/project/data/streaming/docker-demo/inbox]",
+            "startOffset": "{'logOffset': 8}",
+            "endOffset": "{'logOffset': 8}",
+            "latestOffset": "None",
+            "numInputRows": 0,
+            "inputRowsPerSecond": 0.0,
+            "processedRowsPerSecond": 0.0,
+            "metrics": {}
+          }
+        ],
+        "sink": {
+          "description": "FileSink[file:/project/data/streaming/docker-demo/ventanas.parquet]",
+          "numOutputRows": -1,
+          "metrics": {}
+        },
+        "numInputRows": 0,
+        "inputRowsPerSecond": 0.0,
+        "processedRowsPerSecond": 0.0,
+        "observedMetrics": {}
+      }
+    ]
+  }
+}

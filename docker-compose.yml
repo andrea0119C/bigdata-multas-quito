@@ -1,0 +1,17 @@
+services:
+  streaming:
+    image: spark:4.0.5-python3
+    container_name: multas-quito-streaming
+    user: "0:0" # facilita escritura de volúmenes locales en la demostración
+    working_dir: /project
+    environment:
+      SPARK_LOCAL_IP: 127.0.0.1
+      PYTHONUNBUFFERED: "1"
+      TZ: America/Guayaquil
+    volumes:
+      - ./streaming:/project/streaming
+      - ./dataset/schema_multas.json:/project/dataset/schema_multas.json:ro
+      - ./data/streaming:/project/data/streaming
+      - ./checkpoints:/project/checkpoints
+    entrypoint: ["/opt/spark/bin/spark-submit"]
+    command: ["--master", "local[2]", "/project/streaming/procesamiento_streaming.py", "--root", "/project", "--run", "docker-demo"]

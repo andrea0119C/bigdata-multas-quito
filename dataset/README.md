@@ -1,8 +1,6 @@
 # Generación del dataset de multas vehiculares de Quito
 
-## Responsable
-
-Persona 1 — Dataset y calidad de datos.
+Dataset y calidad de datos.
 
 ## Objetivo
 

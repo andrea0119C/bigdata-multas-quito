@@ -1,58 +1,22 @@
-# Diccionario de datos — Multas vehiculares de Quito
+# Diccionario de datos — Histórico de multas Quito
 
-## Descripción general
+Fuente de las reglas: `dataset/contrato_datos.json` (versión 2.0.0). El esquema físico se encuentra en `dataset/schema_multas.json`.
 
-El dataset fue generado mediante PySpark utilizando una semilla
-fija de 42 y ocho particiones de generación. Contiene 5.000.000
-de multas sintéticas base y 5.000 duplicados intencionales.
-
-## Esquema de datos
-
-| Atributo | Tipo de dato | Descripción |
+| Campo | Tipo Spark | Descripción y dominio del histórico |
 |---|---|---|
-| id_multa | LongType | Identificador secuencial de la multa. |
-| placa_hash | StringType | Identificador sintético del vehículo procesado mediante SHA-256 y truncado a 16 caracteres. |
-| fecha_hora | TimestampType | Fecha y hora de la infracción. |
-| sector_vial | StringType | Corredor vial de Quito. |
-| tipo_infraccion | StringType | Categoría de la infracción registrada. |
-| velocidad_kmh | DoubleType | Velocidad registrada en kilómetros por hora. |
-| valor_multa_usd | DoubleType | Valor económico de la multa en dólares. |
-| estado_pago | StringType | Estado del pago de la multa. |
+| id_multa | long | ID sintético entre 1 y 5.000.000; los múltiplos de 1.000 se duplican intencionalmente en Raw. |
+| placa_hash | string | SHA-256 truncado a 16 caracteres hexadecimales sobre `vehiculo_sintetico_<id>`, con ID ficticio de 1 a 100.000. |
+| fecha_hora | timestamp | Enero a noviembre de 2026; presentación en America/Guayaquil. |
+| sector_vial | string | Simón Bolívar, Ruta Viva, Mariscal Sucre, Guayasamín, 10 de Agosto, Maldonado. |
+| tipo_infraccion | string | Exceso Velocidad, Pico y Placa, Semáforo Rojo, Estacionamiento. |
+| velocidad_kmh | double | Estacionamiento: 0; Exceso Velocidad: 110,01–140; Pico y Placa y Semáforo Rojo: 30–100. Ruido intencional: 251–350 solo en movimiento. |
+| valor_multa_usd | double | 46–460 USD, o nulo por ruido intencional. |
+| estado_pago | string | Pagada, Pendiente, Impugnada, Anulada. |
 
-## Dominios de los atributos
+## Calidad del Raw
 
-- Sector vial: Simón Bolívar, Ruta Viva, Mariscal Sucre,
-  Guayasamín, 10 de Agosto y Maldonado.
-- Tipo de infracción: Exceso Velocidad, Pico y Placa,
-  Semáforo Rojo y Estacionamiento.
-- Estado de pago: Pagada, Pendiente, Impugnada y Anulada.
-- Velocidad normal simulada: entre 30 y 140 km/h.
-- Valor de multa: entre 46 y 460 USD.
-- Rango histórico: enero a noviembre de 2026.
-- Zona horaria: America/Guayaquil.
+Se conservan aproximadamente 5 % de montos nulos, 1 % global de errores de radar y duplicados de los múltiplos de 1.000, como entradas para el procesamiento posterior. Los estacionamientos nunca reciben ruido de velocidad. Los rangos anteriores son de generación; las reglas de validación de entradas se consultan en el contrato común.
 
-## Ruido controlado
+Los ocho campos del histórico se mantienen sin cambios. Los metadatos adicionales de Streaming no pertenecen al histórico.
 
-| Tipo de ruido | Proporción configurada |
-|---|---|
-| Valores nulos en valor_multa_usd | Aproximadamente 5% |
-| Velocidades superiores a 250 km/h | Aproximadamente 1% |
-| Duplicados adicionales | 0,1% |
-
-Los resultados exactos se encuentran en metricas_dataset.json.
-
-## Consideraciones de privacidad
-
-Se trabaja exclusivamente con identificadores de vehículos
-sintéticos. Se aplica SHA-256 truncado para representar
-los vehículos y permitir el análisis de reincidencia sin
-utilizar placas reales.
-
-## Integración
-
-Todos los módulos del proyecto deben respetar los nombres,
-tipos y dominios definidos en este diccionario y en el
-archivo schema_multas.json.
-
-Los patrones generados son simulados y no representan
-estadísticas oficiales de movilidad de Quito.
+Todos los datos son sintéticos y los umbrales son parámetros académicos, no límites legales.

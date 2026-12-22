@@ -1,0 +1,248 @@
+{
+  "version_contrato": "2.0.0",
+  "descripcion": "Contrato común Multas Quito: parámetros académicos sintéticos; no son límites legales.",
+  "schema_historico": "dataset/schema_multas.json",
+  "sectores": [
+    "Simón Bolívar",
+    "Ruta Viva",
+    "Mariscal Sucre",
+    "Guayasamín",
+    "10 de Agosto",
+    "Maldonado"
+  ],
+  "catalogo_radares": [
+    {
+      "id_radar": "R01",
+      "sector_vial": "Simón Bolívar",
+      "sector_slug": "simon_bolivar",
+      "radar_slug": "radar_01"
+    },
+    {
+      "id_radar": "R02",
+      "sector_vial": "Simón Bolívar",
+      "sector_slug": "simon_bolivar",
+      "radar_slug": "radar_02"
+    },
+    {
+      "id_radar": "R03",
+      "sector_vial": "Ruta Viva",
+      "sector_slug": "ruta_viva",
+      "radar_slug": "radar_03"
+    },
+    {
+      "id_radar": "R04",
+      "sector_vial": "Ruta Viva",
+      "sector_slug": "ruta_viva",
+      "radar_slug": "radar_04"
+    },
+    {
+      "id_radar": "R05",
+      "sector_vial": "Mariscal Sucre",
+      "sector_slug": "mariscal_sucre",
+      "radar_slug": "radar_05"
+    },
+    {
+      "id_radar": "R06",
+      "sector_vial": "Mariscal Sucre",
+      "sector_slug": "mariscal_sucre",
+      "radar_slug": "radar_06"
+    },
+    {
+      "id_radar": "R07",
+      "sector_vial": "Guayasamín",
+      "sector_slug": "guayasamin",
+      "radar_slug": "radar_07"
+    },
+    {
+      "id_radar": "R08",
+      "sector_vial": "Guayasamín",
+      "sector_slug": "guayasamin",
+      "radar_slug": "radar_08"
+    },
+    {
+      "id_radar": "R09",
+      "sector_vial": "10 de Agosto",
+      "sector_slug": "10_de_agosto",
+      "radar_slug": "radar_09"
+    },
+    {
+      "id_radar": "R10",
+      "sector_vial": "10 de Agosto",
+      "sector_slug": "10_de_agosto",
+      "radar_slug": "radar_10"
+    },
+    {
+      "id_radar": "R11",
+      "sector_vial": "Maldonado",
+      "sector_slug": "maldonado",
+      "radar_slug": "radar_11"
+    },
+    {
+      "id_radar": "R12",
+      "sector_vial": "Maldonado",
+      "sector_slug": "maldonado",
+      "radar_slug": "radar_12"
+    }
+  ],
+  "hash": {
+    "algoritmo": "SHA-256",
+    "prefijo": "vehiculo_sintetico_",
+    "longitud": 16,
+    "codificacion": "utf-8",
+    "id_vehiculo_min": 1,
+    "id_vehiculo_max": 100000
+  },
+  "tiempo": {
+    "zona_horaria_presentacion": "America/Guayaquil",
+    "zona_horaria_evento_streaming": "UTC",
+    "inicio_historico_local": "2026-01-01 00:00:00",
+    "fin_historico_exclusivo_local": "2026-12-01 00:00:00",
+    "formato_evento_streaming": "ISO 8601 con zona UTC"
+  },
+  "velocidad": {
+    "estacionamiento_kmh": 0.0,
+    "umbral_exceso_kmh": 110.0,
+    "maxima_valida_kmh": 250.0,
+    "precision_decimales": 2,
+    "invalida": [
+      "nulo",
+      "NaN",
+      "infinito",
+      "negativo",
+      ">250"
+    ],
+    "validacion_historica": {
+      "Estacionamiento": "=0",
+      "Exceso Velocidad": ">110 y <=250",
+      "Pico y Placa": ">0 y <=110",
+      "Semáforo Rojo": ">0 y <=110"
+    },
+    "regla_streaming": {
+      "normal": ">=0 y <=110",
+      "exceso": ">110 y <=250",
+      "error_radar": ">250"
+    }
+  },
+  "monto": {
+    "min_usd": 46.0,
+    "max_usd": 460.0,
+    "precision_decimales": 2
+  },
+  "historico": {
+    "registros_base": 5000000,
+    "semilla": 42,
+    "particiones": 8,
+    "id_multa_min": 1,
+    "id_multa_max": 5000000,
+    "tipos_infraccion": [
+      "Exceso Velocidad",
+      "Pico y Placa",
+      "Semáforo Rojo",
+      "Estacionamiento"
+    ],
+    "estados_pago": [
+      "Pagada",
+      "Pendiente",
+      "Impugnada",
+      "Anulada"
+    ],
+    "rangos_velocidad_kmh": {
+      "Exceso Velocidad": [
+        110.01,
+        140.0
+      ],
+      "Pico y Placa": [
+        30.0,
+        100.0
+      ],
+      "Semáforo Rojo": [
+        30.0,
+        100.0
+      ],
+      "Estacionamiento": [
+        0.0,
+        0.0
+      ]
+    },
+    "rango_ruido_radar_kmh": [
+      251.0,
+      350.0
+    ],
+    "probabilidad_ruido_radar_global": 0.01,
+    "ruido_solo_movimiento": true,
+    "probabilidad_monto_nulo": 0.05,
+    "duplicar_multiplo_id": 1000,
+    "muestra_ids": 10000,
+    "pesos_sector": [
+      3,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    "horas_pico": [
+      7,
+      8,
+      9,
+      17,
+      18,
+      19
+    ],
+    "probabilidad_horas_pico": 0.6
+  },
+  "streaming": {
+    "id_evento_min": 5000001,
+    "campos_adicionales": [
+      {
+        "name": "id_radar",
+        "type": "string",
+        "nullable": false
+      },
+      {
+        "name": "run_id",
+        "type": "string",
+        "nullable": false
+      }
+    ],
+    "eventos_por_radar_ciclo": 500,
+    "intervalo_segundos": 2,
+    "ciclos_oficiales": 12,
+    "probabilidades": {
+      "normal": 0.74,
+      "exceso": 0.25,
+      "error_radar": 0.01
+    },
+    "rangos_velocidad_kmh": {
+      "normal": [
+        30.0,
+        110.0
+      ],
+      "exceso": [
+        110.01,
+        140.0
+      ],
+      "error_radar": [
+        251.0,
+        350.0
+      ]
+    },
+    "clasificacion": {
+      "normal": {
+        "tipo_infraccion": "Sin infracción",
+        "estado_pago": "No aplica",
+        "valor_multa_usd": null
+      },
+      "exceso": {
+        "tipo_infraccion": "Exceso Velocidad",
+        "estado_pago": "Pendiente",
+        "valor_multa_usd": "simulado según monto.min_usd y monto.max_usd"
+      },
+      "invalido": {
+        "tipo_infraccion": null,
+        "estado_pago": "No aplica",
+        "valor_multa_usd": null
+      }
+    }
+  }
+}

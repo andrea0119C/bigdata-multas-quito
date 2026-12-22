@@ -1,14 +1,12 @@
 # Generación del dataset de multas vehiculares de Quito
 
-Dataset y calidad de datos.
-
 ## Objetivo
 
-Generar un conjunto masivo de multas vehiculares sintéticas
-mediante PySpark, garantizando la reproducibilidad y
-compatibilidad con los módulos Batch, Streaming y NoSQL.
+Generar un histórico de multas sintéticas mediante PySpark,
+aplicando reglas de calidad y garantizando la reproducibilidad
+del dataset.
 
-## Configuración del dataset
+## Configuración
 
 | Parámetro | Valor |
 |---|---|
@@ -17,75 +15,56 @@ compatibilidad con los módulos Batch, Streaming y NoSQL.
 | Semilla | 42 |
 | Particiones de generación | 8 |
 | Formato | Apache Parquet |
-| Zona horaria | America/Guayaquil |
-| Algoritmo hash | SHA-256 truncado |
+| PySpark | 4.0.5 |
+| Algoritmo hash | SHA-256 truncado a 16 caracteres |
 
-## Archivos del módulo
+## Correcciones S12
+
+- Estacionamiento: 0 km/h.
+- Exceso Velocidad: 110,01–140 km/h.
+- Pico y Placa y Semáforo Rojo: 30–100 km/h.
+- Ruido de radar: 251–350 km/h, exclusivamente en movimiento.
+- Contrato de datos compartido entre los módulos.
+
+## Resultados de validación
+
+- 5.000.000 identificadores únicos.
+- 5.000 duplicados intencionales.
+- 250.436 montos nulos.
+- 50.014 velocidades inválidas.
+- 0 estacionamientos incorrectos.
+- 0 filas fuera del dominio de generación.
+
+## Archivos
 
 | Archivo | Descripción |
 |---|---|
-| 01_Generacion_Dataset_Multas_Quito.ipynb | Notebook de generación y validación. |
-| schema_multas.json | Esquema compartido de los ocho atributos. |
-| muestra_multas.parquet | Muestra de 10.010 registros para pruebas. |
-| metricas_dataset.json | Métricas de calidad y rendimiento. |
+| 01_Generacion_Dataset_Multas_Quito.ipynb | Generación y auditoría del histórico. |
+| contrato_datos.json | Contrato común versionado. |
+| schema_multas.json | Esquema de los ocho atributos originales. |
+| muestra_multas.parquet | Muestra oficial de 10.010 registros. |
+| metricas_dataset.json | Resultados de la auditoría. |
+| manifiesto_dataset.json | Versión y trazabilidad del histórico. |
 | diccionario_datos.md | Descripción de atributos y dominios. |
 
-## Instrucciones de ejecución
+## Dataset completo
 
-1. Abrir el notebook en Google Colab.
-2. Instalar la versión de PySpark registrada en las métricas.
-3. Ejecutar las celdas en orden.
-4. Verificar los resultados de generación y calidad.
-5. Respaldar los datos generados en Google Drive.
+[Descargar histórico corregido](https://drive.google.com/drive/folders/1Lk8eloIugb2z7nvwfxiK1N_BpeXVBaMc?usp=sharing)
 
-## Almacenamiento del dataset completo
+Descargar la carpeta completa multas_batch.parquet y colocarla
+en data/raw/multas_batch.parquet/.
 
-El histórico contiene 5.005.000 registros y se encuentra
-almacenado en Google Drive.
+## Ejecución e integración
 
-[Descargar dataset completo en formato Parquet](https://drive.google.com/drive/folders/1GvQBvCDRiqZGOi6IQ4zhXaPK1ixA4_nC?usp=sharing)
+Abrir el notebook en Colab y cargar el contrato y esquema
+compartidos. Utilizar el modo muestra para pruebas o completo
+para generar el histórico definitivo.
 
-La carpeta descargada debe colocarse en:
-
-data/raw/multas_batch.parquet/
-
-Todos los integrantes deben utilizar este mismo histórico
-para garantizar la consistencia de los resultados.
-
-No se debe modificar el dataset original ni subirlo
-directamente al repositorio.
-
-## Integración con Batch
-
-El módulo Batch debe utilizar el histórico original mediante:
+Los integrantes deben utilizar la versión oficial registrada
+en el manifiesto, sin regenerar los datos de manera independiente.
+No subir el Parquet completo a GitHub.
 
 ```python
-df = spark.read.parquet("./data/raw/multas_batch.parquet")
+df = spark.read.parquet("data/raw/multas_batch.parquet")
 ```
 
-Los datos originales deben conservarse sin modificaciones.
-
-## Integración con Streaming
-
-El módulo Streaming debe utilizar el esquema compartido
-y mantener la misma lógica de generación de placa_hash.
-
-Los nuevos identificadores de multas deben ser únicos y
-no coincidir con los identificadores del histórico.
-
-## Reproducibilidad
-
-Se mantiene la semilla 42, ocho particiones de generación
-y la configuración registrada en el notebook.
-
-Se recomienda utilizar el mismo histórico respaldado en
-Google Drive para garantizar la consistencia entre módulos.
-
-## Actividades realizadas
-
-- A02: Definición del esquema.
-- A03: Generación de cinco millones de multas.
-- A04: SHA-256 y ruido controlado.
-- A05: Almacenamiento en Parquet.
-- A11: Validación y registro de métricas.
-- A12: Contribución a la documentación del proyecto.

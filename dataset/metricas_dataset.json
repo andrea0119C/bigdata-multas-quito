@@ -1,4 +1,6 @@
 {
+  "version_dataset": "multas_quito_v2_20261222T144125Z",
+  "estado": "oficial",
   "semilla": 42,
   "particiones_generacion": 8,
   "version_pyspark": "4.0.5",
@@ -8,13 +10,41 @@
   "duplicados_adicionales": 5000,
   "valores_nulos": 250436,
   "porcentaje_nulos": 5.0037,
-  "velocidades_invalidas": 49936,
-  "porcentaje_velocidades_invalidas": 0.9977,
+  "velocidades_invalidas": 50014,
+  "porcentaje_velocidades_invalidas": 0.9993,
   "anuladas_sin_valor": 12449,
+  "estacionamientos_incorrectos": 0,
   "filas_fuera_dominio": 0,
-  "tiempo_generacion_escritura_s": 41.9212,
-  "tiempo_lectura_metadatos_s": 0.4892,
-  "tiempo_validacion_s": 17.6293,
-  "tamano_parquet_mib": 178.18,
-  "ruta_raw": "./data/raw/multas_batch.parquet"
+  "velocidad_por_tipo_sin_ruido": [
+    {
+      "tipo_infraccion": "Estacionamiento",
+      "conteo": 1251307,
+      "min_kmh": 0.0,
+      "max_kmh": 0.0
+    },
+    {
+      "tipo_infraccion": "Exceso Velocidad",
+      "conteo": 1235269,
+      "min_kmh": 110.01,
+      "max_kmh": 140.0
+    },
+    {
+      "tipo_infraccion": "Pico y Placa",
+      "conteo": 1233840,
+      "min_kmh": 30.0,
+      "max_kmh": 100.0
+    },
+    {
+      "tipo_infraccion": "Semáforo Rojo",
+      "conteo": 1234570,
+      "min_kmh": 30.0,
+      "max_kmh": 100.0
+    }
+  ],
+  "tiempo_generacion_escritura_s": 38.0572,
+  "tiempo_lectura_metadatos_s": 0.2612,
+  "tiempo_validacion_s": 37.2475,
+  "tamano_parquet_mib": 178.09,
+  "ruta_raw": "data/raw/multas_batch.parquet",
+  "filas_muestra": 10010
 }

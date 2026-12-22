@@ -1,0 +1,115 @@
+{
+  "responsable": "Valeria",
+  "version_dataset": "multas_quito_v2_20261222T144125Z",
+  "version_contrato": "2.0.0",
+  "estado": "oficial",
+  "fecha_utc": "2026-12-22T14:42:46.722833+00:00",
+  "semilla": 42,
+  "particiones_generacion": 8,
+  "version_pyspark": "4.0.5",
+  "registros_base": 5000000,
+  "filas_raw": 5005000,
+  "archivos_parquet_raw": 8,
+  "ruta_raw": "data/raw/multas_batch.parquet",
+  "ruta_raw_repositorio": "data/raw/multas_batch.parquet",
+  "ruta_drive_relativa": "BigData_Multas_Quito/01_Dataset_Raw/multas_quito_v2_20261222T144125Z/multas_batch.parquet",
+  "schema": {
+    "type": "struct",
+    "fields": [
+      {
+        "name": "id_multa",
+        "type": "long",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "placa_hash",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "fecha_hora",
+        "type": "timestamp",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "sector_vial",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "tipo_infraccion",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "velocidad_kmh",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "valor_multa_usd",
+        "type": "double",
+        "nullable": true,
+        "metadata": {}
+      },
+      {
+        "name": "estado_pago",
+        "type": "string",
+        "nullable": true,
+        "metadata": {}
+      }
+    ]
+  },
+  "contrato_sha256": "89ddbb61adf66d00b91d1ac1332a99b91fcea32cc0c15dbe4981c0cfbf3a4aa4",
+  "schema_sha256": "00f36db7dfdb180b06162dc4b5e4ec8a9c640fda97be20d06513d4294e3575fd",
+  "filas_muestra": 10010,
+  "muestra_sha256": "0c531853ef3a538ec2ad08c8a1ebde29b0972cd29041bea76ce4bee61aa982c7",
+  "partes_raw": [
+    {
+      "archivo": "part-00000-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23298579,
+      "sha256": "5d504fcef523732a80d0abb96ba43a0aed398b75a972d8c2787d4938150a4741"
+    },
+    {
+      "archivo": "part-00001-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23423773,
+      "sha256": "d36ad40bc3dbfb6460934cacf8dc0be9fc8d988125b18c2e1e1a55291ed6ec0f"
+    },
+    {
+      "archivo": "part-00002-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23296090,
+      "sha256": "c8cbeff6a352a682b16e2d917d2dc9cd08fd843d09ec4599b3f60b61c0ac873b"
+    },
+    {
+      "archivo": "part-00003-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23299473,
+      "sha256": "8a9dcd06b3db94afe7c10ecb932ec33296bb1a046124ed3312be5fa5960d54d1"
+    },
+    {
+      "archivo": "part-00004-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23290187,
+      "sha256": "d293071b7da3cc6f645118ab6171fa6a59cd3a69b798e77a7e79acbaac595e42"
+    },
+    {
+      "archivo": "part-00005-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23297771,
+      "sha256": "877379e8af5b4c64fa87321a1a67e81d4431fa1c554441d3c48811bd7b3c86ad"
+    },
+    {
+      "archivo": "part-00006-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23419181,
+      "sha256": "4a9c8363f263556722103d81b465a86151b6d72cffc68d4f94278c87ab9251b9"
+    },
+    {
+      "archivo": "part-00007-dbeeac8d-03ad-4611-9933-1f5e8e7c358f-c000.snappy.parquet",
+      "bytes": 23418949,
+      "sha256": "4a27850ee03c3b63972df07dfb30cfba29134e3e5d26c7cf0740c447844a6e4d"
+    }
+  ]
+}

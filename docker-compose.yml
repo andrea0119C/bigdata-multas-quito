@@ -1,17 +1,48 @@
+# Persona 3: tres servicios Streaming; Persona 4 incorpora MongoDB al mismo Compose.
 services:
+  json-storage:
+    image: busybox:1.37
+    environment:
+      RUN_ID: ${RUN_ID:-s12-demo}
+    volumes:
+      - json_inbox:/storage
+    command: ["sh", "-c", "mkdir -p /storage/historico_radares /storage/inbox/$$RUN_ID /storage/state/runs && touch /storage/.ready && tail -f /dev/null"]
+    healthcheck:
+      test: ["CMD", "test", "-f", "/storage/.ready"]
+      interval: 2s
+      timeout: 2s
+      retries: 10
+  productor:
+    image: python:3.12-slim
+    working_dir: /project
+    environment:
+      PYTHONUNBUFFERED: "1"
+    depends_on:
+      json-storage:
+        condition: service_healthy
+    volumes:
+      - ./streaming:/project/streaming:ro
+      - ./dataset:/project/dataset:ro
+      - json_inbox:/storage
+    command: ["python", "/project/streaming/simulador_radares.py", "--root", "/project", "--storage", "/storage", "--run", "${RUN_ID:-s12-demo}", "--ciclos", "${CICLOS:-2}", "--estado", "${ESTADO:-demo}"]
   streaming:
     image: spark:4.0.5-python3
-    container_name: multas-quito-streaming
-    user: "0:0" # facilita escritura de volúmenes locales en la demostración
+    user: "0:0"
     working_dir: /project
     environment:
       SPARK_LOCAL_IP: 127.0.0.1
       PYTHONUNBUFFERED: "1"
       TZ: America/Guayaquil
+    depends_on:
+      json-storage:
+        condition: service_healthy
     volumes:
       - ./streaming:/project/streaming
-      - ./dataset/schema_multas.json:/project/dataset/schema_multas.json:ro
+      - ./dataset:/project/dataset:ro
+      - json_inbox:/storage:ro
       - ./data/streaming:/project/data/streaming
       - ./checkpoints:/project/checkpoints
     entrypoint: ["/opt/spark/bin/spark-submit"]
-    command: ["--master", "local[2]", "/project/streaming/procesamiento_streaming.py", "--root", "/project", "--run", "docker-demo"]
+    command: ["--master", "local[2]", "--driver-memory", "3g", "/project/streaming/procesamiento_streaming.py", "--root", "/project", "--storage", "/storage", "--run", "${RUN_ID:-s12-demo}", "--ciclos", "${CICLOS:-2}"]
+volumes:
+  json_inbox:

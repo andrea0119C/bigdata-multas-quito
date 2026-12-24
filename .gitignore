@@ -25,3 +25,6 @@ venv/
 *.log
 .DS_Store
 Thumbs.db
+# Streaming S12: almacenamiento local, locks, temporales y resultados generados
+data/streaming/**
+!data/streaming/.gitkeep

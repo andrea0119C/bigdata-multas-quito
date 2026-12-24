@@ -1,0 +1,537 @@
+{
+  "responsable": "Anthony",
+  "version_dataset": "multas_quito_v2_20261222T144125Z",
+  "version_dataset_origen": "multas_quito_v2_20261222T144125Z",
+  "version_contrato": "2.0.0",
+  "manifiesto_origen_sha256": "8f01f7f167900efbcbaab2175a03e359a19abe28150f34dfdee5dc5be0cc6c30",
+  "estado": "oficial",
+  "fecha_utc": "2026-12-24T19:04:10.054204+00:00",
+  "filas_raw": 5005000,
+  "conciliacion": {
+    "duplicados": 5000,
+    "cuarentena": 49960,
+    "descartes": 12308,
+    "curated": 4937732
+  },
+  "salidas": {
+    "curated": {
+      "ruta": "data/curated/multas_limpias.parquet",
+      "filas": 4937732,
+      "archivos": 48,
+      "schema": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "id_multa",
+            "type": "long",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "placa_hash",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "fecha_hora",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "tipo_infraccion",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "velocidad_kmh",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "valor_multa_usd",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "estado_pago",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "atipico_iqr",
+            "type": "boolean",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "valor_multa_usd_original",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "es_imputado",
+            "type": "boolean",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "version_dataset",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "estado_ejecucion",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "sector_vial",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          }
+        ]
+      },
+      "claves": [
+        "id_multa"
+      ]
+    },
+    "quarantine": {
+      "ruta": "data/quarantine/batch/multas_cuarentena.parquet",
+      "filas": 49960,
+      "archivos": 8,
+      "schema": {
+        "type": "struct",
+        "fields": [
+          {
+            "name": "id_multa",
+            "type": "long",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "placa_hash",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "fecha_hora",
+            "type": "timestamp",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "sector_vial",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "tipo_infraccion",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "velocidad_kmh",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "valor_multa_usd",
+            "type": "double",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "estado_pago",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "atipico_iqr",
+            "type": "boolean",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "motivo_cuarentena",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "version_dataset",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          },
+          {
+            "name": "estado_ejecucion",
+            "type": "string",
+            "nullable": true,
+            "metadata": {}
+          }
+        ]
+      },
+      "claves": [
+        "id_multa"
+      ]
+    },
+    "resumenes": {
+      "por_corredor": {
+        "ruta": "data/curated/resumenes/por_corredor",
+        "filas": 6,
+        "archivos": 1,
+        "schema": {
+          "type": "struct",
+          "fields": [
+            {
+              "name": "version_dataset",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "estado_ejecucion",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "sector_vial",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_conocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_desconocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "recaudacion_observada_usd",
+              "type": "decimal(22,2)",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas_movimiento",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "velocidad_media_movimiento_kmh",
+              "type": "double",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_montos_imputados",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            }
+          ]
+        },
+        "claves": [
+          "version_dataset",
+          "sector_vial"
+        ]
+      },
+      "por_hora": {
+        "ruta": "data/curated/resumenes/por_hora",
+        "filas": 24,
+        "archivos": 1,
+        "schema": {
+          "type": "struct",
+          "fields": [
+            {
+              "name": "version_dataset",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "estado_ejecucion",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "hora",
+              "type": "integer",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_conocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_desconocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "recaudacion_observada_usd",
+              "type": "decimal(22,2)",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas_movimiento",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "velocidad_media_movimiento_kmh",
+              "type": "double",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_montos_imputados",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            }
+          ]
+        },
+        "claves": [
+          "version_dataset",
+          "hora"
+        ]
+      },
+      "por_tipo": {
+        "ruta": "data/curated/resumenes/por_tipo",
+        "filas": 4,
+        "archivos": 1,
+        "schema": {
+          "type": "struct",
+          "fields": [
+            {
+              "name": "version_dataset",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "estado_ejecucion",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "tipo_infraccion",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_conocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_desconocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "recaudacion_observada_usd",
+              "type": "decimal(22,2)",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas_movimiento",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "velocidad_media_movimiento_kmh",
+              "type": "double",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_montos_imputados",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            }
+          ]
+        },
+        "claves": [
+          "version_dataset",
+          "tipo_infraccion"
+        ]
+      },
+      "diario_corredor_hora_tipo": {
+        "ruta": "data/curated/resumenes/diario_corredor_hora_tipo",
+        "filas": 192228,
+        "archivos": 3,
+        "schema": {
+          "type": "struct",
+          "fields": [
+            {
+              "name": "version_dataset",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "estado_ejecucion",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "fecha",
+              "type": "date",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "sector_vial",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "hora",
+              "type": "integer",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "tipo_infraccion",
+              "type": "string",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_conocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_pagadas_monto_desconocido",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "recaudacion_observada_usd",
+              "type": "decimal(22,2)",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_multas_movimiento",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "velocidad_media_movimiento_kmh",
+              "type": "double",
+              "nullable": true,
+              "metadata": {}
+            },
+            {
+              "name": "n_montos_imputados",
+              "type": "long",
+              "nullable": true,
+              "metadata": {}
+            }
+          ]
+        },
+        "claves": [
+          "version_dataset",
+          "fecha",
+          "sector_vial",
+          "hora",
+          "tipo_infraccion"
+        ]
+      }
+    }
+  }
+}

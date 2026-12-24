@@ -1,7 +1,7 @@
-sector_vial,total_multas,multas_pagadas,pagadas_valor_conocido,pagadas_valor_desconocido,recaudacion_usd,velocidad_media_kmh,multas_valor_imputado
-10 de Agosto,493385,264077,250714,13363,56442363.89,76.28,23580
-Guayasamín,493165,264065,250805,13260,56618167.39,76.23,23595
-Maldonado,493835,263574,250382,13192,56420637.12,76.16,23549
-Mariscal Sucre,987506,528721,502103,26618,113158302.10,76.24,47298
-Ruta Viva,987299,528057,501741,26316,113222361.79,76.28,46905
-Simón Bolívar,1482611,793906,754488,39418,170052066.00,76.27,70471
+version_dataset,estado_ejecucion,sector_vial,n_multas,n_pagadas,n_pagadas_monto_conocido,n_pagadas_monto_desconocido,recaudacion_observada_usd,n_multas_movimiento,velocidad_media_movimiento_kmh,n_montos_imputados
+multas_quito_v2_20261222T144125Z,oficial,10 de Agosto,493383,264151,250782,13369,56450694.30,369113,85.04,23584
+multas_quito_v2_20261222T144125Z,oficial,Guayasamín,493108,264055,250788,13267,56627320.33,369130,84.95,23609
+multas_quito_v2_20261222T144125Z,oficial,Maldonado,493870,263578,250392,13186,56434965.26,368934,84.97,23536
+multas_quito_v2_20261222T144125Z,oficial,Mariscal Sucre,987511,528714,502108,26606,113155392.19,737629,84.98,47294
+multas_quito_v2_20261222T144125Z,oficial,Ruta Viva,987169,527887,501551,26336,113177468.36,737839,85.05,46929
+multas_quito_v2_20261222T144125Z,oficial,Simón Bolívar,1482691,793920,754444,39476,170018919.17,1108149,85.02,70506

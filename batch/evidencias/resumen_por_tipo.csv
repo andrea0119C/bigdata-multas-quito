@@ -1,5 +1,5 @@
-tipo_infraccion,total_multas,multas_pagadas,pagadas_valor_conocido,pagadas_valor_desconocido,recaudacion_usd,velocidad_media_kmh,multas_valor_imputado
-Estacionamiento,1234527,660248,627435,32813,141535604.73,64.99,58823
-Exceso Velocidad,1235302,661063,628068,32995,141705735.89,109.99,58807
-Pico y Placa,1233902,660313,626913,33400,141224957.39,65.0,59058
-Semáforo Rojo,1234070,660776,627817,32959,141447600.28,64.99,58710
+version_dataset,estado_ejecucion,tipo_infraccion,n_multas,n_pagadas,n_pagadas_monto_conocido,n_pagadas_monto_desconocido,recaudacion_observada_usd,n_multas_movimiento,velocidad_media_movimiento_kmh,n_montos_imputados
+multas_quito_v2_20261222T144125Z,oficial,Estacionamiento,1246938,666817,633663,33154,142950525.24,0,,59424
+multas_quito_v2_20261222T144125Z,oficial,Exceso Velocidad,1230969,658738,625841,32897,141184439.44,1230969,125.0,58625
+multas_quito_v2_20261222T144125Z,oficial,Pico y Placa,1229600,658033,624674,33359,140715299.54,1229600,64.98,58908
+multas_quito_v2_20261222T144125Z,oficial,Semáforo Rojo,1230225,658717,625887,32830,141014495.39,1230225,65.0,58501

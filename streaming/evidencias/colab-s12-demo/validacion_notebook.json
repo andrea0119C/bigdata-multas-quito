@@ -1,0 +1,12 @@
+{
+  "revision_git": "a16c8da2168edb731d262bbb66490022000b4599",
+  "run_id": "colab-s12-demo",
+  "estado": "demo",
+  "historicos": 12,
+  "lotes": 24,
+  "eventos_primer_ciclo": 6000,
+  "eventos_acumulados": 12000,
+  "prefijos_originales_conservados": true,
+  "ids_unicos": true,
+  "reinicio_sin_duplicacion": true
+}

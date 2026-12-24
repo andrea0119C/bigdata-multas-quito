@@ -1,0 +1,685 @@
+{
+  "alertas": [
+    {
+      "id": "2373cb35-6c93-4bcb-84a9-7c0492eeec0d",
+      "runId": "f1e2d76e-924b-434d-9c8a-f0467c541953",
+      "name": "alertas",
+      "timestamp": "2026-12-24T21:12:55.655Z",
+      "batchId": 0,
+      "batchDuration": 19239,
+      "durationMs": {
+        "addBatch": 11107,
+        "commitOffsets": 1953,
+        "getBatch": 573,
+        "latestOffset": 768,
+        "queryPlanning": 3693,
+        "triggerExecution": 19208,
+        "walCommit": 955
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "None",
+          "endOffset": "{'logOffset': 0}",
+          "latestOffset": "None",
+          "numInputRows": 4051,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 210.56187951556734,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/alertas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 4051,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 210.56187951556734,
+      "observedMetrics": {}
+    },
+    {
+      "id": "2373cb35-6c93-4bcb-84a9-7c0492eeec0d",
+      "runId": "f1e2d76e-924b-434d-9c8a-f0467c541953",
+      "name": "alertas",
+      "timestamp": "2026-12-24T21:13:15.117Z",
+      "batchId": 1,
+      "batchDuration": 12336,
+      "durationMs": {
+        "addBatch": 4339,
+        "commitOffsets": 1087,
+        "getBatch": 3366,
+        "latestOffset": 2332,
+        "queryPlanning": 263,
+        "triggerExecution": 12335,
+        "walCommit": 913
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 0}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 4648,
+          "inputRowsPerSecond": 238.82437570650498,
+          "processedRowsPerSecond": 376.7833981841764,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/alertas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 4648,
+      "inputRowsPerSecond": 238.82437570650498,
+      "processedRowsPerSecond": 376.7833981841764,
+      "observedMetrics": {}
+    },
+    {
+      "id": "2373cb35-6c93-4bcb-84a9-7c0492eeec0d",
+      "runId": "f1e2d76e-924b-434d-9c8a-f0467c541953",
+      "name": "alertas",
+      "timestamp": "2026-12-24T21:13:27.457Z",
+      "batchId": 2,
+      "batchDuration": 9794,
+      "durationMs": {
+        "addBatch": 2967,
+        "commitOffsets": 1081,
+        "getBatch": 3317,
+        "latestOffset": 1549,
+        "queryPlanning": 73,
+        "triggerExecution": 9794,
+        "walCommit": 796
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 1}",
+          "endOffset": "{'logOffset': 2}",
+          "latestOffset": "None",
+          "numInputRows": 4719,
+          "inputRowsPerSecond": 382.41491085899514,
+          "processedRowsPerSecond": 481.825607514805,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/alertas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 4719,
+      "inputRowsPerSecond": 382.41491085899514,
+      "processedRowsPerSecond": 481.825607514805,
+      "observedMetrics": {}
+    },
+    {
+      "id": "2373cb35-6c93-4bcb-84a9-7c0492eeec0d",
+      "runId": "f1e2d76e-924b-434d-9c8a-f0467c541953",
+      "name": "alertas",
+      "timestamp": "2026-12-24T21:13:37.259Z",
+      "batchId": 3,
+      "batchDuration": 8053,
+      "durationMs": {
+        "addBatch": 3247,
+        "commitOffsets": 501,
+        "getBatch": 2442,
+        "latestOffset": 979,
+        "queryPlanning": 155,
+        "triggerExecution": 8053,
+        "walCommit": 721
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 2}",
+          "endOffset": "{'logOffset': 3}",
+          "latestOffset": "None",
+          "numInputRows": 4731,
+          "inputRowsPerSecond": 482.656600693736,
+          "processedRowsPerSecond": 587.4829256177821,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/alertas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 4731,
+      "inputRowsPerSecond": 482.656600693736,
+      "processedRowsPerSecond": 587.4829256177821,
+      "observedMetrics": {}
+    },
+    {
+      "id": "2373cb35-6c93-4bcb-84a9-7c0492eeec0d",
+      "runId": "f1e2d76e-924b-434d-9c8a-f0467c541953",
+      "name": "alertas",
+      "timestamp": "2026-12-24T21:13:45.314Z",
+      "batchId": 4,
+      "batchDuration": 3743,
+      "durationMs": {
+        "addBatch": 2177,
+        "commitOffsets": 395,
+        "getBatch": 101,
+        "latestOffset": 535,
+        "queryPlanning": 58,
+        "triggerExecution": 3743,
+        "walCommit": 471
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 3}",
+          "endOffset": "{'logOffset': 4}",
+          "latestOffset": "None",
+          "numInputRows": 618,
+          "inputRowsPerSecond": 76.72253258845438,
+          "processedRowsPerSecond": 165.10820197702378,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/alertas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 618,
+      "inputRowsPerSecond": 76.72253258845438,
+      "processedRowsPerSecond": 165.10820197702378,
+      "observedMetrics": {}
+    }
+  ],
+  "cuarentena": [
+    {
+      "id": "71a78e57-ef7f-4d6a-8ae4-9103f9baa18c",
+      "runId": "1af0f3fc-bac5-4266-b12c-b5b4002ea08f",
+      "name": "cuarentena",
+      "timestamp": "2026-12-24T21:12:56.226Z",
+      "batchId": 0,
+      "batchDuration": 21305,
+      "durationMs": {
+        "addBatch": 11941,
+        "commitOffsets": 1555,
+        "getBatch": 5673,
+        "latestOffset": 1023,
+        "queryPlanning": 274,
+        "triggerExecution": 21304,
+        "walCommit": 816
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "None",
+          "endOffset": "{'logOffset': 0}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 844.8720957521708,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/cuarentena.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 844.8720957521708,
+      "observedMetrics": {}
+    },
+    {
+      "id": "71a78e57-ef7f-4d6a-8ae4-9103f9baa18c",
+      "runId": "1af0f3fc-bac5-4266-b12c-b5b4002ea08f",
+      "name": "cuarentena",
+      "timestamp": "2026-12-24T21:13:17.537Z",
+      "batchId": 1,
+      "batchDuration": 11811,
+      "durationMs": {
+        "addBatch": 3614,
+        "commitOffsets": 1271,
+        "getBatch": 4856,
+        "latestOffset": 1169,
+        "queryPlanning": 259,
+        "triggerExecution": 11810,
+        "walCommit": 616
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 0}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 844.6342264558209,
+          "processedRowsPerSecond": 1524.003048006096,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/cuarentena.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 844.6342264558209,
+      "processedRowsPerSecond": 1524.003048006096,
+      "observedMetrics": {}
+    },
+    {
+      "id": "71a78e57-ef7f-4d6a-8ae4-9103f9baa18c",
+      "runId": "1af0f3fc-bac5-4266-b12c-b5b4002ea08f",
+      "name": "cuarentena",
+      "timestamp": "2026-12-24T21:13:29.351Z",
+      "batchId": 2,
+      "batchDuration": 8446,
+      "durationMs": {
+        "addBatch": 2776,
+        "commitOffsets": 719,
+        "getBatch": 3466,
+        "latestOffset": 829,
+        "queryPlanning": 94,
+        "triggerExecution": 8445,
+        "walCommit": 545
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 1}",
+          "endOffset": "{'logOffset': 2}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 1523.6160487557136,
+          "processedRowsPerSecond": 2131.1863604072933,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/cuarentena.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 1523.6160487557136,
+      "processedRowsPerSecond": 2131.1863604072933,
+      "observedMetrics": {}
+    },
+    {
+      "id": "71a78e57-ef7f-4d6a-8ae4-9103f9baa18c",
+      "runId": "1af0f3fc-bac5-4266-b12c-b5b4002ea08f",
+      "name": "cuarentena",
+      "timestamp": "2026-12-24T21:13:37.799Z",
+      "batchId": 3,
+      "batchDuration": 8013,
+      "durationMs": {
+        "addBatch": 2370,
+        "commitOffsets": 394,
+        "getBatch": 3242,
+        "latestOffset": 949,
+        "queryPlanning": 157,
+        "triggerExecution": 8013,
+        "walCommit": 893
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 2}",
+          "endOffset": "{'logOffset': 3}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 2130.681818181818,
+          "processedRowsPerSecond": 2246.3496817671285,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/cuarentena.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 2130.681818181818,
+      "processedRowsPerSecond": 2246.3496817671285,
+      "observedMetrics": {}
+    }
+  ],
+  "ventanas": [
+    {
+      "id": "ff949d11-25cf-4339-98ef-7417b44ae027",
+      "runId": "38692bfc-f41d-411f-a25e-75800cc32cb0",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T21:12:57.170Z",
+      "batchId": 0,
+      "batchDuration": 25416,
+      "durationMs": {
+        "addBatch": 11812,
+        "commitOffsets": 1321,
+        "getBatch": 5775,
+        "latestOffset": 1057,
+        "queryPlanning": 4056,
+        "triggerExecution": 25415,
+        "walCommit": 1371
+      },
+      "eventTime": {
+        "avg": "2026-12-24T21:12:53.246Z",
+        "max": "2026-12-24T21:12:55.249Z",
+        "min": "2026-12-24T21:12:51.249Z",
+        "watermark": "1970-01-01T00:00:00.000Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "stateStoreSave",
+          "numRowsTotal": 6,
+          "numRowsUpdated": 6,
+          "numRowsRemoved": 0,
+          "allUpdatesTimeMs": 839,
+          "allRemovalsTimeMs": 712,
+          "commitTimeMs": 1916,
+          "memoryUsedBytes": 2832,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 4,
+          "numStateStoreInstances": 4,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 0,
+            "loadedMapCacheMissCount": 0,
+            "stateOnCurrentVersionSizeBytes": 2256
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "None",
+          "endOffset": "{'logOffset': 0}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 708.2152974504249,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 708.2152974504249,
+      "observedMetrics": {}
+    },
+    {
+      "id": "ff949d11-25cf-4339-98ef-7417b44ae027",
+      "runId": "38692bfc-f41d-411f-a25e-75800cc32cb0",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T21:13:22.634Z",
+      "batchId": 1,
+      "batchDuration": 11549,
+      "durationMs": {
+        "addBatch": 4099,
+        "commitOffsets": 1095,
+        "getBatch": 3503,
+        "latestOffset": 1398,
+        "queryPlanning": 499,
+        "triggerExecution": 11548,
+        "walCommit": 929
+      },
+      "eventTime": {
+        "avg": "2026-12-24T21:12:59.249Z",
+        "max": "2026-12-24T21:13:01.252Z",
+        "min": "2026-12-24T21:12:57.249Z",
+        "watermark": "2026-12-24T21:12:45.249Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "stateStoreSave",
+          "numRowsTotal": 12,
+          "numRowsUpdated": 12,
+          "numRowsRemoved": 0,
+          "allUpdatesTimeMs": 465,
+          "allRemovalsTimeMs": 162,
+          "commitTimeMs": 1913,
+          "memoryUsedBytes": 6064,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 4,
+          "numStateStoreInstances": 4,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 8,
+            "loadedMapCacheMissCount": 0,
+            "stateOnCurrentVersionSizeBytes": 3840
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 0}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 706.8803016022621,
+          "processedRowsPerSecond": 1558.5765001298814,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 706.8803016022621,
+      "processedRowsPerSecond": 1558.5765001298814,
+      "observedMetrics": {}
+    },
+    {
+      "id": "ff949d11-25cf-4339-98ef-7417b44ae027",
+      "runId": "38692bfc-f41d-411f-a25e-75800cc32cb0",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T21:13:34.196Z",
+      "batchId": 2,
+      "batchDuration": 9878,
+      "durationMs": {
+        "addBatch": 4147,
+        "commitOffsets": 1801,
+        "getBatch": 1611,
+        "latestOffset": 960,
+        "queryPlanning": 218,
+        "triggerExecution": 9877,
+        "walCommit": 1129
+      },
+      "eventTime": {
+        "avg": "2026-12-24T21:13:05.252Z",
+        "max": "2026-12-24T21:13:07.253Z",
+        "min": "2026-12-24T21:13:03.252Z",
+        "watermark": "2026-12-24T21:12:51.252Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "stateStoreSave",
+          "numRowsTotal": 12,
+          "numRowsUpdated": 6,
+          "numRowsRemoved": 0,
+          "allUpdatesTimeMs": 259,
+          "allRemovalsTimeMs": 97,
+          "commitTimeMs": 1100,
+          "memoryUsedBytes": 6272,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 4,
+          "numStateStoreInstances": 4,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 16,
+            "loadedMapCacheMissCount": 0,
+            "stateOnCurrentVersionSizeBytes": 3904
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 1}",
+          "endOffset": "{'logOffset': 2}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 1556.8240788790868,
+          "processedRowsPerSecond": 1822.231220894918,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 1556.8240788790868,
+      "processedRowsPerSecond": 1822.231220894918,
+      "observedMetrics": {}
+    },
+    {
+      "id": "ff949d11-25cf-4339-98ef-7417b44ae027",
+      "runId": "38692bfc-f41d-411f-a25e-75800cc32cb0",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T21:13:44.084Z",
+      "batchId": 3,
+      "batchDuration": 6185,
+      "durationMs": {
+        "addBatch": 3540,
+        "commitOffsets": 318,
+        "getBatch": 758,
+        "latestOffset": 955,
+        "queryPlanning": 123,
+        "triggerExecution": 6185,
+        "walCommit": 486
+      },
+      "eventTime": {
+        "avg": "2026-12-24T21:13:11.265Z",
+        "max": "2026-12-24T21:13:13.269Z",
+        "min": "2026-12-24T21:13:09.255Z",
+        "watermark": "2026-12-24T21:12:57.253Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "stateStoreSave",
+          "numRowsTotal": 18,
+          "numRowsUpdated": 12,
+          "numRowsRemoved": 0,
+          "allUpdatesTimeMs": 290,
+          "allRemovalsTimeMs": 109,
+          "commitTimeMs": 1221,
+          "memoryUsedBytes": 7968,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 4,
+          "numStateStoreInstances": 4,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 24,
+            "loadedMapCacheMissCount": 0,
+            "stateOnCurrentVersionSizeBytes": 5536
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 2}",
+          "endOffset": "{'logOffset': 3}",
+          "latestOffset": "None",
+          "numInputRows": 18000,
+          "inputRowsPerSecond": 1820.388349514563,
+          "processedRowsPerSecond": 2910.266774454325,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 18000,
+      "inputRowsPerSecond": 1820.388349514563,
+      "processedRowsPerSecond": 2910.266774454325,
+      "observedMetrics": {}
+    },
+    {
+      "id": "ff949d11-25cf-4339-98ef-7417b44ae027",
+      "runId": "38692bfc-f41d-411f-a25e-75800cc32cb0",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T21:13:50.271Z",
+      "batchId": 4,
+      "batchDuration": 3089,
+      "durationMs": {
+        "addBatch": 2295,
+        "commitOffsets": 464,
+        "getBatch": 0,
+        "latestOffset": 9,
+        "queryPlanning": 39,
+        "triggerExecution": 3089,
+        "walCommit": 272
+      },
+      "eventTime": {
+        "watermark": "2026-12-24T21:13:03.269Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "stateStoreSave",
+          "numRowsTotal": 12,
+          "numRowsUpdated": 0,
+          "numRowsRemoved": 6,
+          "allUpdatesTimeMs": 19,
+          "allRemovalsTimeMs": 391,
+          "commitTimeMs": 1293,
+          "memoryUsedBytes": 7520,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 4,
+          "numStateStoreInstances": 4,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 32,
+            "loadedMapCacheMissCount": 0,
+            "stateOnCurrentVersionSizeBytes": 4032
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-oficial]",
+          "startOffset": "{'logOffset': 3}",
+          "endOffset": "{'logOffset': 3}",
+          "latestOffset": "None",
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-oficial/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "observedMetrics": {}
+    }
+  ]
+}

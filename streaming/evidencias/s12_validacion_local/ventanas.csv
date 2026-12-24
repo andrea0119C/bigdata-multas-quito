@@ -1,0 +1,7 @@
+ventana_inicio,ventana_fin,run_id,sector_vial,n_eventos,n_alertas,velocidad_promedio_kmh
+2026-12-24 15:50:50,2026-12-24 15:51:00,local-s12,10 de Agosto,991,232,83.87
+2026-12-24 15:50:50,2026-12-24 15:51:00,local-s12,Guayasamín,991,237,81.59
+2026-12-24 15:50:50,2026-12-24 15:51:00,local-s12,Maldonado,994,257,84.24
+2026-12-24 15:50:50,2026-12-24 15:51:00,local-s12,Mariscal Sucre,990,244,84.74
+2026-12-24 15:50:50,2026-12-24 15:51:00,local-s12,Ruta Viva,985,271,84.56
+2026-12-24 15:50:50,2026-12-24 15:51:00,local-s12,Simón Bolívar,990,265,84.97

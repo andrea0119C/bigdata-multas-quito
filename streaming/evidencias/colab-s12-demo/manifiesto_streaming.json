@@ -1,0 +1,23 @@
+{
+  "run_id": "colab-s12-demo",
+  "estado_ejecucion": "demo",
+  "version_contrato": "2.0.0",
+  "eventos_totales": 12000,
+  "alertas": 3009,
+  "cuarentena": 123,
+  "ventanas": 6,
+  "ruta_alertas": "data/streaming/colab-s12-demo/alertas.parquet",
+  "ruta_cuarentena": "data/streaming/colab-s12-demo/cuarentena.parquet",
+  "ruta_ventanas": "data/streaming/colab-s12-demo/ventanas.parquet",
+  "clave_alertas": [
+    "run_id",
+    "id_multa"
+  ],
+  "clave_ventanas": [
+    "run_id",
+    "sector_vial",
+    "ventana_inicio",
+    "ventana_fin"
+  ],
+  "fecha_utc": "2026-12-24T22:27:18.355305+00:00"
+}

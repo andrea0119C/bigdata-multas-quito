@@ -1,0 +1,2 @@
+PASS clasificación: 16/16 casos
+PASS watermark: 1 tardío(s) fuera de ventanas; alerta tardía conservada; 1 evento en ventanas cerradas

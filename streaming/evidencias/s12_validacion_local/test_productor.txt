@@ -1,0 +1,10 @@
+Ciclo 1: 12 lotes nuevos; 6000 eventos del run
+Run test: 12 lotes, 6000 eventos
+Ciclo 2: 12 lotes nuevos; 12000 eventos del run
+Run test: 24 lotes, 12000 eventos
+Run test: 24 lotes, 12000 eventos
+Run test: 24 lotes, 12000 eventos
+Ciclo 1: 12 lotes nuevos; 6000 eventos del run
+Run test-otro: 12 lotes, 6000 eventos
+PASS: 12 históricos; 500→1000 por radar, prefijo intacto; 12.000 IDs únicos; reejecución idempotente; recuperación de cola; IDs globales entre runs.
+Distribución de cuarentena (dos ciclos): {None: 11878, 'error_radar': 122}

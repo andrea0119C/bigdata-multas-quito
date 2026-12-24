@@ -1,0 +1,23 @@
+{
+  "run_id": "s12-oficial",
+  "estado_ejecucion": "oficial",
+  "version_contrato": "2.0.0",
+  "eventos_totales": 72000,
+  "alertas": 18088,
+  "cuarentena": 679,
+  "ventanas": 6,
+  "ruta_alertas": "data/streaming/s12-oficial/alertas.parquet",
+  "ruta_cuarentena": "data/streaming/s12-oficial/cuarentena.parquet",
+  "ruta_ventanas": "data/streaming/s12-oficial/ventanas.parquet",
+  "clave_alertas": [
+    "run_id",
+    "id_multa"
+  ],
+  "clave_ventanas": [
+    "run_id",
+    "sector_vial",
+    "ventana_inicio",
+    "ventana_fin"
+  ],
+  "fecha_utc": "2026-12-24T21:14:02.031885+00:00"
+}

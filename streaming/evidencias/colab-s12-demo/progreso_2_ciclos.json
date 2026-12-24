@@ -1,0 +1,213 @@
+{
+  "alertas": [
+    {
+      "id": "813e6696-c708-4628-a217-37b3ee7b9f53",
+      "runId": "90c7546c-bfdb-45ec-aeef-cd919b43a921",
+      "name": "alertas",
+      "timestamp": "2026-12-24T22:25:40.100Z",
+      "batchId": 1,
+      "batchDuration": 10197,
+      "durationMs": {
+        "addBatch": 7822,
+        "commitOffsets": 223,
+        "getBatch": 127,
+        "latestOffset": 280,
+        "queryPlanning": 1530,
+        "triggerExecution": 10196,
+        "walCommit": 160
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/json_storage_colab-s12-demo/inbox/colab-s12-demo]",
+          "startOffset": "{'logOffset': 0}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 1598,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 156.71275865450625,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/colab-s12-demo/alertas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 1598,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 156.71275865450625,
+      "observedMetrics": {}
+    }
+  ],
+  "cuarentena": [
+    {
+      "id": "3c0e219d-ebb8-41df-aafd-0d53a050451a",
+      "runId": "ed0b1c3c-0c57-4dbd-a1de-47a658cd4ed0",
+      "name": "cuarentena",
+      "timestamp": "2026-12-24T22:25:40.094Z",
+      "batchId": 1,
+      "batchDuration": 9107,
+      "durationMs": {
+        "addBatch": 6709,
+        "commitOffsets": 209,
+        "getBatch": 128,
+        "latestOffset": 275,
+        "queryPlanning": 1533,
+        "triggerExecution": 9097,
+        "walCommit": 158
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/json_storage_colab-s12-demo/inbox/colab-s12-demo]",
+          "startOffset": "{'logOffset': 0}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 6000,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 658.8338640606128,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/colab-s12-demo/cuarentena.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 6000,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 658.8338640606128,
+      "observedMetrics": {}
+    }
+  ],
+  "ventanas": [
+    {
+      "id": "df50f0e9-21ec-48a3-8596-9cd7c96a786d",
+      "runId": "991195d7-32ae-4243-b145-c59c18f40270",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T22:25:40.093Z",
+      "batchId": 2,
+      "batchDuration": 14517,
+      "durationMs": {
+        "addBatch": 11854,
+        "commitOffsets": 90,
+        "getBatch": 129,
+        "latestOffset": 275,
+        "queryPlanning": 1941,
+        "triggerExecution": 14513,
+        "walCommit": 161
+      },
+      "eventTime": {
+        "avg": "2026-12-24T22:25:13.846Z",
+        "max": "2026-12-24T22:25:13.846Z",
+        "min": "2026-12-24T22:25:13.846Z",
+        "watermark": "2026-12-24T22:23:37.647Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "stateStoreSave",
+          "numRowsTotal": 12,
+          "numRowsUpdated": 6,
+          "numRowsRemoved": 0,
+          "allUpdatesTimeMs": 634,
+          "allRemovalsTimeMs": 575,
+          "commitTimeMs": 519,
+          "memoryUsedBytes": 5328,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 4,
+          "numStateStoreInstances": 4,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 4,
+            "loadedMapCacheMissCount": 4,
+            "stateOnCurrentVersionSizeBytes": 3808
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/json_storage_colab-s12-demo/inbox/colab-s12-demo]",
+          "startOffset": "{'logOffset': 0}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 6000,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 413.30853482124405,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/colab-s12-demo/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 6000,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 413.30853482124405,
+      "observedMetrics": {}
+    },
+    {
+      "id": "df50f0e9-21ec-48a3-8596-9cd7c96a786d",
+      "runId": "991195d7-32ae-4243-b145-c59c18f40270",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T22:25:54.619Z",
+      "batchId": 3,
+      "batchDuration": 2360,
+      "durationMs": {
+        "addBatch": 2003,
+        "commitOffsets": 64,
+        "getBatch": 1,
+        "latestOffset": 12,
+        "queryPlanning": 183,
+        "triggerExecution": 2360,
+        "walCommit": 73
+      },
+      "eventTime": {
+        "watermark": "2026-12-24T22:25:03.846Z"
+      },
+      "stateOperators": [
+        {
+          "operatorName": "stateStoreSave",
+          "numRowsTotal": 6,
+          "numRowsUpdated": 0,
+          "numRowsRemoved": 6,
+          "allUpdatesTimeMs": 90,
+          "allRemovalsTimeMs": 357,
+          "commitTimeMs": 268,
+          "memoryUsedBytes": 5472,
+          "numRowsDroppedByWatermark": 0,
+          "numShufflePartitions": 4,
+          "numStateStoreInstances": 4,
+          "customMetrics": {
+            "loadedMapCacheHitCount": 12,
+            "loadedMapCacheMissCount": 4,
+            "stateOnCurrentVersionSizeBytes": 2272
+          }
+        }
+      ],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/json_storage_colab-s12-demo/inbox/colab-s12-demo]",
+          "startOffset": "{'logOffset': 1}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/content/multas_quito_ny1xbcwc/proyecto/data/streaming/colab-s12-demo/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "observedMetrics": {}
+    }
+  ]
+}

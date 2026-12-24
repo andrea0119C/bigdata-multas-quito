@@ -1,0 +1,113 @@
+{
+  "alertas": [
+    {
+      "id": "aca79b01-619a-40ea-a7a2-c87550c7a368",
+      "runId": "caa07cb5-2750-47c1-b741-ff412a6f9052",
+      "name": "alertas",
+      "timestamp": "2026-12-24T21:10:55.945Z",
+      "batchId": 2,
+      "batchDuration": 54,
+      "durationMs": {
+        "latestOffset": 18,
+        "triggerExecution": 54
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-demo]",
+          "startOffset": "{'logOffset': 1}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-demo/alertas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "observedMetrics": {}
+    }
+  ],
+  "cuarentena": [
+    {
+      "id": "d301a4d5-677d-4a94-96b6-dfb7cac3429d",
+      "runId": "8da6a554-6212-4255-9e96-7e7d09da4502",
+      "name": "cuarentena",
+      "timestamp": "2026-12-24T21:10:55.948Z",
+      "batchId": 2,
+      "batchDuration": 51,
+      "durationMs": {
+        "latestOffset": 22,
+        "triggerExecution": 51
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-demo]",
+          "startOffset": "{'logOffset': 1}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-demo/cuarentena.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "observedMetrics": {}
+    }
+  ],
+  "ventanas": [
+    {
+      "id": "048e30df-b9a2-4970-90a6-860fa0f9ce23",
+      "runId": "e7efd577-512a-43d4-b9ad-ce506e79a0d1",
+      "name": "ventanas",
+      "timestamp": "2026-12-24T21:10:55.917Z",
+      "batchId": 4,
+      "batchDuration": 82,
+      "durationMs": {
+        "latestOffset": 26,
+        "triggerExecution": 80
+      },
+      "eventTime": {},
+      "stateOperators": [],
+      "sources": [
+        {
+          "description": "FileStreamSource[file:/storage/inbox/s12-demo]",
+          "startOffset": "{'logOffset': 1}",
+          "endOffset": "{'logOffset': 1}",
+          "latestOffset": "None",
+          "numInputRows": 0,
+          "inputRowsPerSecond": 0.0,
+          "processedRowsPerSecond": 0.0,
+          "metrics": {}
+        }
+      ],
+      "sink": {
+        "description": "FileSink[file:/project/data/streaming/s12-demo/ventanas.parquet]",
+        "numOutputRows": -1,
+        "metrics": {}
+      },
+      "numInputRows": 0,
+      "inputRowsPerSecond": 0.0,
+      "processedRowsPerSecond": 0.0,
+      "observedMetrics": {}
+    }
+  ]
+}

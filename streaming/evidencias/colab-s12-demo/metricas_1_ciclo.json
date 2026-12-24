@@ -1,0 +1,40 @@
+{
+  "version_contrato": "2.0.0",
+  "pyspark": "4.0.5",
+  "run_id": "colab-s12-demo",
+  "estado_ejecucion": "demo",
+  "ciclos": 1,
+  "eventos_por_radar_ciclo": 500,
+  "archivos_inbox": 12,
+  "eventos_totales": 6000,
+  "eventos_por_radar": {
+    "R01": 500,
+    "R02": 500,
+    "R03": 500,
+    "R04": 500,
+    "R05": 500,
+    "R06": 500,
+    "R07": 500,
+    "R08": 500,
+    "R09": 500,
+    "R10": 500,
+    "R11": 500,
+    "R12": 500
+  },
+  "normales_validos": 4466,
+  "eventos_validos": 5938,
+  "alertas_esperadas": 1472,
+  "alertas_persistidas": 1472,
+  "cuarentena_esperada": 62,
+  "cuarentena_persistida": 62,
+  "motivos_cuarentena": {
+    "error_radar": 62
+  },
+  "ventanas_cerradas": 0,
+  "eventos_en_ventanas_cerradas": 0,
+  "validos_no_en_ventanas_cerradas": 5938,
+  "tardios_descartados_en_esta_sesion": 0,
+  "duracion_media_micro_lote_ms_sesion": 11825,
+  "tiempo_sesion_s": 25.276,
+  "validaciones_superadas": true
+}

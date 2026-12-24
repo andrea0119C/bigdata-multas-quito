@@ -1,0 +1,31 @@
+id_multa,placa_hash,fecha_hora,sector_vial,tipo_infraccion,velocidad_kmh,valor_multa_usd,estado_pago,id_radar,run_id,motivo_cuarentena
+5000013,fb8957fe89fb0303,2026-12-24 16:12:51.249000,Simón Bolívar,,342.31,,No aplica,R01,s12-oficial,error_radar
+5000315,c777d81758d7913b,2026-12-24 16:12:51.249000,Simón Bolívar,,256.06,,No aplica,R01,s12-oficial,error_radar
+5000382,bfc59b911c31284f,2026-12-24 16:12:51.249000,Simón Bolívar,,331.23,,No aplica,R01,s12-oficial,error_radar
+5000467,f4d2bbe98f07c62e,2026-12-24 16:12:51.249000,Simón Bolívar,,306.45,,No aplica,R01,s12-oficial,error_radar
+5000522,06bb2e5e433bb2be,2026-12-24 16:12:51.249000,Simón Bolívar,,311.37,,No aplica,R02,s12-oficial,error_radar
+5000619,aa35549766f35424,2026-12-24 16:12:51.249000,Simón Bolívar,,324.25,,No aplica,R02,s12-oficial,error_radar
+5000641,3fc65aa107213fa9,2026-12-24 16:12:51.249000,Simón Bolívar,,251.06,,No aplica,R02,s12-oficial,error_radar
+5000685,096f4272277f7a07,2026-12-24 16:12:51.249000,Simón Bolívar,,289.45,,No aplica,R02,s12-oficial,error_radar
+5001213,6b592660d3ee414a,2026-12-24 16:12:51.249000,Ruta Viva,,284.29,,No aplica,R03,s12-oficial,error_radar
+5001228,f906dce3bab85a66,2026-12-24 16:12:51.249000,Ruta Viva,,311.08,,No aplica,R03,s12-oficial,error_radar
+5001266,cf05a38d942a63ca,2026-12-24 16:12:51.249000,Ruta Viva,,280.49,,No aplica,R03,s12-oficial,error_radar
+5001332,a812121429e996f3,2026-12-24 16:12:51.249000,Ruta Viva,,338.33,,No aplica,R03,s12-oficial,error_radar
+5001358,8d7c5c046c8ffdc5,2026-12-24 16:12:51.249000,Ruta Viva,,311.53,,No aplica,R03,s12-oficial,error_radar
+5001404,93d75b249eb84a2a,2026-12-24 16:12:51.249000,Ruta Viva,,319.04,,No aplica,R03,s12-oficial,error_radar
+5001685,a9ce044ae4e5faad,2026-12-24 16:12:51.249000,Ruta Viva,,305.35,,No aplica,R04,s12-oficial,error_radar
+5001750,2c2d00cd5cd08cc5,2026-12-24 16:12:51.249000,Ruta Viva,,329.87,,No aplica,R04,s12-oficial,error_radar
+5001753,a21f6e18e16daa2c,2026-12-24 16:12:51.249000,Ruta Viva,,281.12,,No aplica,R04,s12-oficial,error_radar
+5001978,410708bc71f903a6,2026-12-24 16:12:51.249000,Ruta Viva,,252.99,,No aplica,R04,s12-oficial,error_radar
+5001979,edf33119d13dfcdb,2026-12-24 16:12:51.249000,Ruta Viva,,291.17,,No aplica,R04,s12-oficial,error_radar
+5002092,78542e6f52656c61,2026-12-24 16:12:51.249000,Mariscal Sucre,,303.83,,No aplica,R05,s12-oficial,error_radar
+5002262,ef02a7b076aef95b,2026-12-24 16:12:51.249000,Mariscal Sucre,,331.3,,No aplica,R05,s12-oficial,error_radar
+5002405,cad64375bbbf1141,2026-12-24 16:12:51.249000,Mariscal Sucre,,273.78,,No aplica,R05,s12-oficial,error_radar
+5002459,f300b4d1fcb8defc,2026-12-24 16:12:51.249000,Mariscal Sucre,,289.57,,No aplica,R05,s12-oficial,error_radar
+5002845,4d2ce22486ca3464,2026-12-24 16:12:51.249000,Mariscal Sucre,,252.58,,No aplica,R06,s12-oficial,error_radar
+5002934,e09d4b15ec600d64,2026-12-24 16:12:51.249000,Mariscal Sucre,,290.24,,No aplica,R06,s12-oficial,error_radar
+5003263,3ac09eeaefbcc017,2026-12-24 16:12:51.249000,Guayasamín,,334.66,,No aplica,R07,s12-oficial,error_radar
+5003270,2f107cdcfcf76f2c,2026-12-24 16:12:51.249000,Guayasamín,,263.87,,No aplica,R07,s12-oficial,error_radar
+5003393,04f0a346fc92e72e,2026-12-24 16:12:51.249000,Guayasamín,,308.76,,No aplica,R07,s12-oficial,error_radar
+5003637,60d6cd2dfda5cc4c,2026-12-24 16:12:51.249000,Guayasamín,,320.31,,No aplica,R08,s12-oficial,error_radar
+5003641,d921b13e9f67ea82,2026-12-24 16:12:51.249000,Guayasamín,,306.25,,No aplica,R08,s12-oficial,error_radar

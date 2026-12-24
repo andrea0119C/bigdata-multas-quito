@@ -1,0 +1,40 @@
+{
+  "version_contrato": "2.0.0",
+  "pyspark": "4.0.5",
+  "run_id": "s12-oficial",
+  "estado_ejecucion": "oficial",
+  "ciclos": 12,
+  "eventos_por_radar_ciclo": 500,
+  "archivos_inbox": 144,
+  "eventos_totales": 72000,
+  "eventos_por_radar": {
+    "R01": 6000,
+    "R02": 6000,
+    "R03": 6000,
+    "R04": 6000,
+    "R05": 6000,
+    "R06": 6000,
+    "R07": 6000,
+    "R08": 6000,
+    "R09": 6000,
+    "R10": 6000,
+    "R11": 6000,
+    "R12": 6000
+  },
+  "normales_validos": 53233,
+  "eventos_validos": 71321,
+  "alertas_esperadas": 18088,
+  "alertas_persistidas": 18088,
+  "cuarentena_esperada": 679,
+  "cuarentena_persistida": 679,
+  "motivos_cuarentena": {
+    "error_radar": 679
+  },
+  "ventanas_cerradas": 6,
+  "eventos_en_ventanas_cerradas": 29735,
+  "validos_no_en_ventanas_cerradas": 41586,
+  "tardios_descartados_en_esta_sesion": 0,
+  "duracion_media_micro_lote_ms_sesion": 10633,
+  "tiempo_sesion_s": 63.324,
+  "validaciones_superadas": true
+}

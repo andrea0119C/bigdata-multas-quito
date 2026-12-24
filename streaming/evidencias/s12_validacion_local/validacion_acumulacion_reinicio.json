@@ -1,0 +1,47 @@
+{
+  "entorno": "Spark local[2], PySpark 4.0.5, Java 21; no Docker",
+  "estado": "demo",
+  "run_id": "local-s12",
+  "historico_archivos": {
+    "radar_12.json": 1000,
+    "radar_11.json": 1000,
+    "radar_10.json": 1000,
+    "radar_09.json": 1000,
+    "radar_08.json": 1000,
+    "radar_07.json": 1000,
+    "radar_06.json": 1000,
+    "radar_05.json": 1000,
+    "radar_04.json": 1000,
+    "radar_03.json": 1000,
+    "radar_02.json": 1000,
+    "radar_01.json": 1000
+  },
+  "archivos_fuente_registrados_por_consulta": {
+    "alertas": 24,
+    "cuarentena": 24,
+    "ventanas": 24
+  },
+  "reinicio_sin_variacion_de_conteos": true,
+  "comparacion": {
+    "eventos_totales": {
+      "antes": 12000,
+      "despues": 12000
+    },
+    "alertas_persistidas": {
+      "antes": 2996,
+      "despues": 2996
+    },
+    "cuarentena_persistida": {
+      "antes": 117,
+      "despues": 117
+    },
+    "ventanas_cerradas": {
+      "antes": 6,
+      "despues": 6
+    },
+    "eventos_en_ventanas_cerradas": {
+      "antes": 5941,
+      "despues": 5941
+    }
+  }
+}

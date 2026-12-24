@@ -1,157 +1,134 @@
 # Procesamiento por lotes de multas vehiculares en Quito
 
-Batch, optimización y preparación de datos históricos — Persona 2.
+**Persona 2 — Anthony | Correcciones S10 e integración S12**
 
-## Objetivo
+Este módulo consume el histórico corregido por Persona 1 (contrato 2.0.0), aplica un ETL con PySpark y entrega las capas Quarantine/Curated y resúmenes que consumirá MongoDB. No genera datos ni modifica Raw o Streaming.
 
-Procesar el histórico sintético generado por el módulo [`dataset`](../dataset/README.md) mediante PySpark. El flujo elimina duplicados, trata valores nulos, detecta atípicos con IQR, separa errores de radar y genera una capa Curated particionada por corredor vial con resúmenes históricos reutilizables por MongoDB, el dashboard y las siguientes etapas del proyecto.
+## 1. Ejecutar
 
-## Configuración de la ejecución
+1. Colab: abrir `02_Procesamiento_Batch.ipynb` en CPU. Local: ejecutar desde la raíz del repositorio, con Java 17+ y PySpark 4.0.5.
+2. Ejecutar con `MODO = "muestra"`. En Colab, los archivos de dataset se descargan de la revisión publicada de Vale si no existen; en local, usar los archivos del repo. El notebook verifica sus huellas, el esquema y los conteos.
+3. Validar las salidas de prueba y la conciliación. Los datos demo llevan el sufijo `_demo_muestra` y estado `demo`; se guardan en `data/pruebas_batch/` y no se integran como definitivos.
+4. Reiniciar el entorno de Colab. Cambiar a `MODO = "completo"` y usar el directorio Parquet de Vale (8 partes), en `data/raw/multas_batch.parquet/` para local o en Drive. En Colab, `RUTA_DRIVE = ""` usa la ruta del manifiesto; si la carpeta compartida está en otra ubicación, ajustar la ruta exacta.
+5. Ejecutar todas las fases. Si ya existe una salida, moverla a un respaldo versionado antes de reejecutar; el notebook no sobreescribe Parquet previo.
+6. Al terminar se generan métricas, manifiesto, plan físico y tres CSV pequeños. Para descargar las evidencias y compartir resultados por Drive, activar las dos opciones de la última fase. La corrida completa debe tener estado `oficial` y la versión exacta del manifiesto fuente.
 
-| Parámetro | Valor |
+## 2. Fases del ETL
+
+- Verificar la versión, esquema y conteo de entrada contra el manifiesto del dataset. Se comprueban las huellas SHA-256 de la muestra o de todas las partes del histórico.
+- Eliminar únicamente copias exactas; comprobar que no existen IDs contradictorios. Reutilizar y liberar DataFrames materializados.
+- Recalcular IQR solo sobre velocidades de movimiento positivas y finitas, con y sin ruido radar. IQR es diagnóstico, no un filtro automático.
+- Validar lecturas inválidas antes de comprobar la combinación tipo/velocidad. Registrar motivos de cuarentena y validar los restantes campos contra el contrato. Las multas anuladas sin monto se descartan solo una vez, después de cuarentena.
+- Imputar por la mediana en filas elegibles. Mantener `valor_multa_usd_original` y `es_imputado`. Los montos imputados no se contabilizan como dinero observado.
+- Escribir Curated por `sector_vial`. Generar y persistir cada resumen una sola vez, leer los artefactos resultantes y comprobar los totales. El promedio de velocidad excluye estacionamiento.
+- Verificar el plan físico con `explain("formatted")`: partition pruning, pushdown, Exchange cuando aparezca. Comprobar equivalencia DataFrame y SQL; no interpretar los tiempos como benchmark controlado.
+- Conciliar filas: Raw = duplicados + cuarentena + descartes + Curated. Validar persistencia, dominios, unicidad y versiones.
+
+## 3. Entrega a MongoDB
+
+| Salida oficial | Clave de integración |
 |---|---|
-| Entorno | Google Colab, CPU (2 núcleos) |
-| Python | 3.13.18 |
-| PySpark | 4.0.5 |
-| Java | OpenJDK 21.0.13.1 |
-| Master | `local[*]` |
-| Particiones de intercambio | 8 |
-| Memoria de driver configurada | 4 GB |
-| Zona horaria | `America/Guayaquil` |
-| Modo de ejecución | Histórico completo |
-| Formato de entrada y salida | Apache Parquet |
+| `data/curated/multas_limpias.parquet/` | id_multa (particionado por sector) |
+| `data/quarantine/batch/multas_cuarentena.parquet/` | id_multa |
+| `data/curated/resumenes/por_corredor/` | version_dataset, sector_vial |
+| `data/curated/resumenes/por_hora/` | version_dataset, hora |
+| `data/curated/resumenes/por_tipo/` | version_dataset, tipo_infraccion |
+| `data/curated/resumenes/diario_corredor_hora_tipo/` | version_dataset, fecha, sector_vial, hora, tipo_infraccion |
 
-## Archivos del módulo
+Los cuatro resúmenes tienen `version_dataset`, `estado_ejecucion`, `n_multas`, `n_pagadas`, `n_pagadas_monto_conocido`, `n_pagadas_monto_desconocido`, `recaudacion_observada_usd` (decimal), `n_multas_movimiento`, `velocidad_media_movimiento_kmh` (nulo para grupos sin movimiento) y `n_montos_imputados`. Fecha y hora se calculan en America/Guayaquil. MongoDB debe usar el mapeo sector_vial → sector y tipo_infraccion → tipo si requiere sus nombres cortos.
 
-| Archivo | Descripción |
+Equivalencias con la versión anterior:
+| Anterior | Actual |
 |---|---|
-| [`02_Procesamiento_Batch.ipynb`](02_Procesamiento_Batch.ipynb) | Notebook ejecutado con el histórico completo. |
-| [`metricas_batch.json`](evidencias/metricas_batch.json) | Conteos, indicadores, IQR, tiempos y validaciones. |
-| [`plan_fisico.txt`](evidencias/plan_fisico.txt) | Plan generado por `explain("formatted")`. |
-| [`resumen_por_corredor.csv`](evidencias/resumen_por_corredor.csv) | Resumen de seis corredores viales. |
-| [`resumen_por_hora.csv`](evidencias/resumen_por_hora.csv) | Resumen de las 24 horas del día. |
-| [`resumen_por_tipo.csv`](evidencias/resumen_por_tipo.csv) | Resumen de los cuatro tipos de infracción. |
+| total_multas | n_multas |
+| multas_pagadas | n_pagadas |
+| pagadas_valor_conocido | n_pagadas_monto_conocido |
+| pagadas_valor_desconocido | n_pagadas_monto_desconocido |
+| recaudacion_usd | recaudacion_observada_usd |
+| velocidad_media_kmh | velocidad_media_movimiento_kmh (población corregida) |
+| multas_valor_imputado | n_montos_imputados |
+| valor_multa_imputado (Curated) | es_imputado |
 
-## Instrucciones de ejecución
+Compartir el directorio completo de las capas y resúmenes por Drive, bajo `BigData_Multas_Quito/02_Resultados_Batch/<version_dataset>/`, junto a `manifiesto_batch.json` y evidencias. No subir los Parquet masivos a GitHub.
 
-1. Abrir el notebook en Google Colab con un entorno de CPU.
-2. Ejecutar la preparación del entorno; el notebook instala PySpark 4.0.5 si es necesario.
-3. En la primera celda de código de la **Fase 1**, usar `MODO = "muestra"` para una prueba con 10.010 registros descargados del repositorio, o `MODO = "completo"` para el histórico compartido por Persona 1.
-4. Para el histórico en Google Drive, usar `USAR_DRIVE = True` y ajustar `RUTA_DRIVE` a la carpeta Parquet accesible desde la cuenta del integrante. Alternativamente, usar `USAR_DRIVE = False` y colocar el histórico en `data/raw/multas_batch.parquet/` dentro de la carpeta de trabajo.
-5. Ejecutar todas las celdas en orden. Las salidas de la muestra y del histórico se guardan por separado.
-6. En la sección de descarga y respaldo, activar `DESCARGAR_EVIDENCIAS` si se desea obtener el ZIP de evidencias. Activar `RESPALDAR_SALIDAS_DRIVE` solo en modo completo y cuando se quiera conservar una copia de las capas generadas en Drive.
+## 4. Evidencias y estado
 
-El flujo no modifica el histórico original ni publica automáticamente contenido en GitHub.
+El procesamiento Batch se ejecutó exitosamente en Google Colab
+con PySpark 4.0.5, utilizando el histórico oficial de la Persona 1.
 
-## Capas de datos e integración
+- Versión del dataset: `multas_quito_v2_20261222T144125Z`.
+- Versión del contrato de datos: `2.0.0`.
+- Fecha de ejecución: 24/12/2026.
+- Estado de ejecución: oficial.
+- Tiempo total registrado: 512,01 segundos.
 
-| Capa | Ruta relativa de referencia | Función |
-|---|---|---|
-| Raw | `data/raw/multas_batch.parquet/` | Histórico original de Persona 1, de solo lectura durante Batch. |
-| Quarantine | `data/quarantine/batch/multas_cuarentena.parquet/` | Registros con errores de radar u otras inconsistencias, con el motivo de cuarentena. |
-| Curated | `data/curated/multas_limpias.parquet/` | Registros depurados, particionados físicamente por `sector_vial`. |
-| Resúmenes | `data/curated/resumenes/` | Agregaciones reutilizables (`por_corredor`, `por_hora`, `por_tipo`, `diario_corredor_hora_tipo`). |
-
-Las capas Parquet masivas no se almacenan en GitHub; se respaldan y comparten con el equipo mediante Drive. El esquema base se conserva y Curated añade `atipico_iqr`, `valor_multa_usd_original` y `valor_multa_imputado` como metadatos de calidad.
-
-## Resultados de la ejecución completa
-
-### A06 — Limpieza y tratamiento de nulos
-
-| Indicador | Registros |
-|---|---:|
-| Filas RAW | 5.005.000 |
-| Identificadores únicos RAW | 5.000.000 |
-| Duplicados eliminados | 5.000 |
-| Filas después de deduplicar | 5.000.000 |
-| Valores nulos RAW en `valor_multa_usd` | 250.436 |
-| Anuladas sin valor RAW | 12.449 |
-| Anuladas sin valor descartadas después de cuarentena | 12.305 |
-| Importes imputados en Curated | 235.398 |
-| Mediana utilizada para imputación | 252,87 USD |
-
-Se eliminan copias exactas y se verifica que no queden identificadores repetidos con valores contradictorios. Los valores nulos recuperables se imputan con la mediana de montos observados válidos y se conserva una marca para distinguirlos. La recaudación utiliza únicamente montos originales conocidos de multas pagadas; no incluye importes imputados.
-
-### A07 — IQR y cuarentena
+### Resultados del procesamiento completo
 
 | Indicador | Resultado |
 |---|---:|
-| Q1 | 53,53 km/h |
-| Q3 | 94,89 km/h |
-| IQR | 41,36 km/h |
-| Límite inferior | −8,51 km/h |
-| Límite superior | 156,93 km/h |
-| Atípicos estadísticos después de deduplicar | 49.894 |
-| Velocidades > 250 km/h después de deduplicar | 49.894 |
-| Registros en cuarentena | 49.894 |
+| Registros Raw | 5.005.000 |
+| Identificadores únicos en Raw | 5.000.000 |
+| Duplicados eliminados | 5.000 |
+| Registros en cuarentena | 49.960 |
+| Anuladas sin monto descartadas | 12.308 |
+| Registros Curated | 4.937.732 |
+| Montos imputados | 235.458 |
+| Mediana de imputación | 252,90 USD |
+| Montos nulos en Curated | 0 |
+| Velocidades inválidas en Curated | 0 |
+| Recaudación observada | 565.864.759,61 USD |
 
-El IQR detectó todos los errores de radar presentes después de eliminar duplicados. Se aplica la regla obligatoria de cuarentena por velocidades superiores a 250 km/h, independientemente de la clasificación estadística. De los registros en cuarentena, 138 también eran multas anuladas sin valor, por lo que no se vuelven a contabilizar como descartes.
+La conciliación de registros se verificó correctamente:
 
-### A08 — Conciliación y persistencia
+5.005.000 = 5.000 + 49.960 + 12.308 + 4.937.732
 
-```text
-5.005.000 filas RAW
-    − 5.000 duplicados
-    − 49.894 filas en cuarentena
-    − 12.305 anuladas sin valor descartadas
-  = 4.937.801 filas Curated
-```
+### Resúmenes históricos
 
-La capa Curated conserva el 98,66 % de las filas físicas del RAW y contiene 4.937.801 identificadores únicos. No quedan importes nulos en el campo tratado ni lecturas de radar superiores a 250 km/h. Los 235.398 importes imputados permanecen en Curated; no se contabilizan como filas eliminadas.
-
-### A09 — Agregaciones históricas
-
-| Agrupación | Grupos generados |
+| Resumen | Registros |
 |---|---:|
-| Corredor vial | 6 |
-| Hora local | 24 |
-| Tipo de infracción | 4 |
-| Fecha, corredor, hora y tipo | 192.225 |
+| Por corredor vial | 6 |
+| Por hora | 24 |
+| Por tipo de infracción | 4 |
+| Diario por corredor, hora y tipo | 192.228 |
 
-Los cuatro resúmenes concilian con 4.937.801 multas depuradas, de las cuales 2.642.400 están pagadas. Existe monto original conocido para 2.510.233 de las multas pagadas y monto desconocido para 132.167. La suma de recaudación observada es de 565.913.898,29 USD en el escenario sintético depurado. Los CSV de los tres primeros resúmenes están disponibles en `evidencias/`.
+Los cuatro resúmenes mantienen claves únicas y totales
+consistentes con la capa Curated.
 
-### A10 — Particionamiento y auditoría del plan físico
+### Validaciones y optimización
 
-La escritura con `partitionBy("sector_vial")` generó seis directorios físicos, cada uno con ocho archivos Parquet (48 archivos en total). El plan físico de la consulta por corredor y estado de pago muestra:
+- Escritura particionada por seis corredores viales.
+- Generación de 48 archivos Parquet en Curated.
+- Verificación de PartitionFilters, PushedFilters y Exchange.
+- Equivalencia de resultados entre SparkSQL y la API DataFrame.
+- Verificación de unicidad, conciliación y ausencia de
+  velocidades inválidas y montos nulos en Curated.
+- Conservación del monto original y la marca de imputación.
 
-- `PartitionFilters`: selección de la partición de Simón Bolívar.
-- `PushedFilters`: filtro `estado_pago = 'Pagada'` enviado al lector Parquet.
-- `Exchange`: redistribución por `tipo_infraccion` para la agrupación.
+Todas las validaciones internas del procesamiento Batch
+fueron superadas.
 
-El plan se obtuvo antes de la acción y reporta un `AdaptiveSparkPlan` no final. La consulta mediante DataFrame y su equivalente en SparkSQL produjeron resultados idénticos. Los tiempos corresponden a una ejecución, no a un benchmark controlado.
+### Archivos de evidencia
 
-### A11 — Tiempos y validaciones
+Disponibles en la carpeta `batch/evidencias/`:
 
-| Fase medida | Tiempo (s) |
-|---|---:|
-| Lectura de metadatos | 7,0956 |
-| Auditoría RAW | 29,6723 |
-| Deduplicación | 44,8280 |
-| IQR | 9,6489 |
-| Clasificación | 37,8316 |
-| Escritura de cuarentena | 7,0255 |
-| Imputación y control | 41,5371 |
-| Escritura Curated | 30,0468 |
-| Escritura de resúmenes | 27,5343 |
-| Consulta DataFrame | 3,1129 |
-| Consulta SparkSQL | 2,0936 |
-| Validaciones finales | 4,8416 |
-| Tiempo total desde lectura | 288,4608 |
+- `metricas_batch.json`
+- `manifiesto_batch.json`
+- `plan_fisico.txt`
+- `resumen_por_corredor.csv`
+- `resumen_por_hora.csv`
+- `resumen_por_tipo.csv`
 
-El tiempo total incluye acciones intermedias y otras operaciones de las fases. No equivale necesariamente a la suma de los tiempos parciales. Los conteos iniciales coinciden con las métricas del módulo [`dataset`](../dataset/metricas_dataset.json): 5.005.000 filas, 5.000.000 IDs únicos, 5.000 duplicados adicionales, 250.436 nulos, 49.936 velocidades inválidas y 12.449 anuladas sin valor. El número de errores de radar se reduce a 49.894 después de deduplicar.
+Los resultados Parquet se encuentran respaldados en Google Drive,
+dentro de `BigData_Multas_Quito/02_Resultados_Batch/`, bajo
+la versión oficial del dataset, para su integración con MongoDB.
 
-Se superaron las comprobaciones de unicidad, conciliación de filas, disyunción Curated–Quarantine, persistencia, montos tratados, umbral de velocidad, consistencia de los resúmenes y equivalencia con SparkSQL.
+La prueba independiente de los umbrales del contrato se encuentra
+en `tests/comunes/test_umbrales_velocidad.py` y debe ejecutarse
+por separado.
 
-## Actividades realizadas
+La prueba independiente de los umbrales del contrato fue
+ejecutada correctamente en un entorno local con PySpark.
+Se superaron los 11 casos de prueba (11/11 PASS).
 
-- A06: eliminación de duplicados, tratamiento de nulos y descarte de anuladas sin valor.
-- A07: aplicación del IQR y separación de lecturas inválidas de radar.
-- A08: consumo de Raw y generación de Quarantine y Curated.
-- A09: agregaciones históricas por corredor, hora y tipo de infracción.
-- A10: particionamiento físico por corredor y análisis del plan de Spark.
-- A11: registro de tiempos y comparación de conteos con Persona 1.
-- A12: contribución de Persona 2 a la documentación y verificación del hito `v1-batch`; su publicación definitiva es grupal.
-
-## Consideraciones de integración
-
-Los resúmenes históricos y Curated son insumos de las capas NoSQL, Dashboard, Machine Learning y Recomendador. En el futuro entrenamiento, debe usarse el monto original y ajustar la imputación únicamente con los datos de entrenamiento para evitar fuga de información. Las métricas y patrones son sintéticos y no representan estadísticas oficiales de movilidad, recaudación o riesgo vial de Quito.
+Los datos son sintéticos; las cifras obtenidas no representan
+estadísticas reales del Distrito Metropolitano de Quito.

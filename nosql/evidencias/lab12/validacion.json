@@ -1,0 +1,98 @@
+{
+  "version": "multas_quito_v2_20261222T144125Z",
+  "run": "s12-oficial",
+  "alcance": "completo",
+  "parquet_vs_redis": "PASS",
+  "doble_carga": "PASS",
+  "n_multas": 4937732,
+  "recaudacion_observada_usd": "565864759.61",
+  "alertas": 18088,
+  "ventanas": 6,
+  "consulta_ms": 1212.5654999399558,
+  "deuda": [
+    {
+      "sector_vial": "Mariscal Sucre",
+      "alertas_pendientes": 3066,
+      "deuda_centavos": 78207950,
+      "vel_promedio_kmh": 125.00102087410306
+    },
+    {
+      "sector_vial": "Ruta Viva",
+      "alertas_pendientes": 3047,
+      "deuda_centavos": 76491379,
+      "vel_promedio_kmh": 125.06994420741712
+    },
+    {
+      "sector_vial": "Guayasamín",
+      "alertas_pendientes": 3026,
+      "deuda_centavos": 76247824,
+      "vel_promedio_kmh": 124.80849306014541
+    },
+    {
+      "sector_vial": "10 de Agosto",
+      "alertas_pendientes": 2988,
+      "deuda_centavos": 75952674,
+      "vel_promedio_kmh": 124.7376639892905
+    },
+    {
+      "sector_vial": "Simón Bolívar",
+      "alertas_pendientes": 2995,
+      "deuda_centavos": 75654054,
+      "vel_promedio_kmh": 125.0247245409015
+    },
+    {
+      "sector_vial": "Maldonado",
+      "alertas_pendientes": 2966,
+      "deuda_centavos": 75071375,
+      "vel_promedio_kmh": 125.06293998651383
+    }
+  ],
+  "snapshot": {
+    "historico": {
+      "filas": 192430,
+      "indices": {
+        "multas_quito:lab12:batch:multas_quito_v2_20261222T144125Z:completo:idx:corredores": 6,
+        "multas_quito:lab12:batch:multas_quito_v2_20261222T144125Z:completo:idx:ranking": 6,
+        "multas_quito:lab12:batch:multas_quito_v2_20261222T144125Z:completo:idx:matriz": 168,
+        "multas_quito:lab12:batch:multas_quito_v2_20261222T144125Z:completo:idx:por_hora": 24,
+        "multas_quito:lab12:batch:multas_quito_v2_20261222T144125Z:completo:idx:por_tipo": 4,
+        "multas_quito:lab12:batch:multas_quito_v2_20261222T144125Z:completo:idx:diario_corredor_hora_tipo": 192228
+      },
+      "sha256": "54b2e0af63d84d7d6b08e49466d5c4e56799f6669699ea6494cd792069d0c0f6"
+    },
+    "alertas": {
+      "filas": 18088,
+      "indices": {
+        "multas_quito:lab12:stream:s12-oficial:idx:alertas": 18088,
+        "multas_quito:lab12:stream:s12-oficial:idx:sector_fecha:Guayasam%C3%ADn": 3026,
+        "multas_quito:lab12:stream:s12-oficial:idx:estado:Pendiente": 18088,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R07": 1518,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R08": 1508,
+        "multas_quito:lab12:stream:s12-oficial:idx:sector_fecha:Maldonado": 2966,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R11": 1504,
+        "multas_quito:lab12:stream:s12-oficial:idx:sector_fecha:Ruta%20Viva": 3047,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R03": 1490,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R12": 1462,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R04": 1557,
+        "multas_quito:lab12:stream:s12-oficial:idx:sector_fecha:Sim%C3%B3n%20Bol%C3%ADvar": 2995,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R01": 1566,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R02": 1429,
+        "multas_quito:lab12:stream:s12-oficial:idx:sector_fecha:Mariscal%20Sucre": 3066,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R05": 1553,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R06": 1513,
+        "multas_quito:lab12:stream:s12-oficial:idx:sector_fecha:10%20de%20Agosto": 2988,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R09": 1483,
+        "multas_quito:lab12:stream:s12-oficial:idx:radar:R10": 1505
+      },
+      "sha256": "6c9d2edc4980223e1e1feee3ce9f81c553f96b843cf453246b6a506e65d97aa7"
+    },
+    "ventanas": {
+      "filas": 6,
+      "indices": {
+        "multas_quito:lab12:stream:s12-oficial:idx:ventanas": 6
+      },
+      "sha256": "d21e3f72bec7cb42d09532d0cc215cec594c2554437ef67ec067f370e3e635fd"
+    }
+  },
+  "persistencia_tras_reinicio": "PASS"
+}

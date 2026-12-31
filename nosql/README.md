@@ -181,8 +181,6 @@ Mariscal Sucre concentra el mayor número de alertas y el mayor importe pendient
 
 ### Archivos de evidencia
 
-Conservar en `evidencias/lab12/` los siguientes archivos de la ejecución local:
-
 | Archivo | Comprobación |
 |---|---|
 | [01_redis_healthy.webp](evidencias/lab12/01_redis_healthy.webp) | Servicio Redis saludable |
@@ -199,9 +197,9 @@ Conservar en `evidencias/lab12/` los siguientes archivos de la ejecución local:
 | [validacion.json](evidencias/lab12/validacion.json) | Resultado de las validaciones automáticas |
 
 ## 7. Integración, entrega y uso de IA
+Se realizaron todas las pruebas correspondientes al módulo NoSQL utilizando los datos completos del proyecto. Se comprobó que la información almacenada en Redis coincide con los resultados de Apache Spark, que no se generan duplicados al realizar una segunda carga y que los datos se mantienen después de reiniciar el contenedor.
 
-Las pruebas del módulo NoSQL se completaron exitosamente en modo completo. Queda pendiente la revisión e integración con los demás componentes del equipo y la aprobación del grupo antes de crear el tag `v3-nosql`. El informe académico y su fuente LaTeX se preparan por separado.
+Como siguiente paso, se debe integrar este módulo con el trabajo de los demás integrantes del grupo y verificar el funcionamiento del proyecto en conjunto. Una vez finalizada esta revisión, se podrá crear la etiqueta v3-nosql en GitHub.
 
-No incluir `.env`, `.venv`, los Parquet masivos, los ZIP de Drive ni los archivos del volumen Redis en GitHub. Los datos grandes permanecen en Drive y el repositorio conserva el notebook, la configuración, la documentación y las evidencias ligeras.
-
+Debido al tamaño de los archivos Parquet, los datos utilizados se encuentran almacenados en Google Drive. En GitHub se incluyen únicamente el notebook, la configuración de Redis, la documentación y las evidencias de las pruebas realizadas. Los archivos de configuración con credenciales y las dependencias del entorno se mantienen de forma local.
 Se utilizó ChatGPT como apoyo para adaptar el laboratorio de MongoDB a Redis, desarrollar y revisar el código, diagnosticar errores del entorno Windows y organizar la documentación. 
